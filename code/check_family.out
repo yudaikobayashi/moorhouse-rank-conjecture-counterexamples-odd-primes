@@ -77,7 +77,6 @@ m=3 p=5 n=40: group Z_5 x| Z_2^3, bound of the conjecture for k=5: 36
   pattern (1, 1, 0, 0)         u1=2 u2=0 s=[0, 0, 1, 1]  rank 5-net 192, omitting row 1..4: [157, 157, 155, 155], omitting inf: 155; violations at rows [1, 2]
   pattern (0, 1, 0, 1)         u1=2 u2=0 s=[1, 0, 1, 0]  rank 5-net 192, omitting row 1..4: [155, 157, 155, 157], omitting inf: 155; violations at rows [2, 4]
   pattern (1, 0, 1, 1)         u1=2 u2=0 s=[0, 1, 0, 0]  rank 5-net 192, omitting row 1..4: [157, 155, 157, 157], omitting inf: 155; violations at rows [1, 3, 4]
-  extension: 6-net of order 40 (axioms checked) contains the 5-net with ranks 192, 157; dim N of the 6-net 11, omitting each class [8, 8, 8, 6, 8, 8]
   all comparisons agree
 m=3 p=7 n=56: group Z_7 x| Z_2^3, bound of the conjecture for k=5: 52
   k_2 = eps_4                  u1=2 u2=0 s=[1, 1, 1, 0]  rank 5-net 272, omitting row 1..4: [219, 219, 219, 221], omitting inf: 219; violations at rows [4]
@@ -98,11 +97,9 @@ m=3 p=7 n=56: group Z_7 x| Z_2^3, bound of the conjecture for k=5: 52
   pattern (1, 1, 0, 0)         u1=2 u2=0 s=[0, 0, 1, 1]  rank 5-net 272, omitting row 1..4: [221, 221, 219, 219], omitting inf: 219; violations at rows [1, 2]
   pattern (0, 1, 0, 1)         u1=2 u2=0 s=[1, 0, 1, 0]  rank 5-net 272, omitting row 1..4: [219, 221, 219, 221], omitting inf: 219; violations at rows [2, 4]
   pattern (1, 0, 1, 1)         u1=2 u2=0 s=[0, 1, 0, 0]  rank 5-net 272, omitting row 1..4: [221, 219, 221, 221], omitting inf: 219; violations at rows [1, 3, 4]
-  extension: 7-net of order 56 (axioms checked) contains the 5-net with ranks 272, 221; dim N of the 7-net 16, omitting each class [11, 13, 11, 9, 11, 11, 12]
   all comparisons agree
 m=4 p=5 n=80: group Z_5 x| Z_2^4, bound of the conjecture for k=5: 76
   k_2 = eps_4                  u1=2 u2=0 s=[1, 1, 1, 0]  rank 5-net 392, omitting row 1..4: [315, 315, 315, 317], omitting inf: 315; violations at rows [4]
   k = 0                        u1=2 u2=1 s=[1, 1, 1, 1]  rank 5-net 392, omitting row 1..4: [315, 315, 315, 315], omitting inf: 314; violations at rows []
   k random                     u1=0 u2=0 s=[0, 0, 0, 0]  rank 5-net 396, omitting row 1..4: [317, 317, 317, 317], omitting inf: 317; violations at rows []
-  extension: 6-net of order 80 (axioms checked) contains the 5-net with ranks 392, 317; dim N of the 6-net 11, omitting each class [8, 8, 8, 6, 8, 8]
   all comparisons agree

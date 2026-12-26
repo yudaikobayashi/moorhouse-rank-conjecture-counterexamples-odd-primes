@@ -1,0 +1,46 @@
+n = 20 = 2^2*5: 5-net, axioms checked, p-rank 92 = 5n - 8; dim N of all 31 sets of classes agrees with Theorem 5
+   k | pairs (k-subnet, class) | violations | rank k-subnet | rank (k-1)-subnet | difference | conjectured >=
+   3 | 30 | 0
+   4 | 20 | 0
+   5 | 5 | 1 | 92 | 77 | 15 | 16
+   violating: {1, 2, 3, 4, inf}, omit 4
+
+n = 40 = 2^3*5: 6-net, axioms checked, p-rank 229 = 6n - 11; dim N of all 63 sets of classes agrees with Theorem 5
+   k | pairs (k-subnet, class) | violations | rank k-subnet | rank (k-1)-subnet | difference | conjectured >=
+   3 | 60 | 0
+   4 | 60 | 0
+   5 | 30 | 3 | 192 | 157 | 35 | 36
+   6 | 6 | 0
+   violating: {1, 2, 3, 4, inf}, omit 4
+   violating: {1, 2, 4, 5, inf}, omit 4
+   violating: {2, 3, 4, 5, inf}, omit 4
+
+n = 80 = 2^4*5: 6-net, axioms checked, p-rank 469 = 6n - 11; dim N of all 63 sets of classes agrees with Theorem 5
+   k | pairs (k-subnet, class) | violations | rank k-subnet | rank (k-1)-subnet | difference | conjectured >=
+   3 | 60 | 0
+   4 | 60 | 0
+   5 | 30 | 3 | 392 | 317 | 75 | 76
+   6 | 6 | 0
+   violating: {1, 2, 3, 4, inf}, omit 4
+   violating: {1, 2, 4, 5, inf}, omit 4
+   violating: {2, 3, 4, 5, inf}, omit 4
+
+n = 56 = 2^3*7: 8-net, axioms checked, p-rank 427 = 8n - 21; dim N of all 255 sets of classes agrees with Theorem 5
+   k | pairs (k-subnet, class) | violations | rank k-subnet | rank (k-1)-subnet | difference | conjectured >=
+   3 | 168 | 0
+   4 | 280 | 0
+   5 | 280 | 10 | 272 | 221 | 51 | 52
+   6 | 168 | 0
+   7 | 56 | 5 | 376 | 327 | 49 | 50
+   8 | 8 | 0
+
+n = 88 = 2^3*11: 9-net, axioms checked, p-rank 764 = 9n - 28; dim N of all 511 sets of classes agrees with Theorem 5
+   k | pairs (k-subnet, class) | violations | rank k-subnet | rank (k-1)-subnet | difference | conjectured >=
+   3 | 252 | 0
+   4 | 504 | 0
+   5 | 630 | 15 | 432 | 349 | 83 | 84
+   6 | 504 | 0
+   7 | 252 | 15 | 600 | 519 | 81 | 82
+   8 | 72 | 0
+   9 | 9 | 1 | 764 | 685 | 79 | 80
+

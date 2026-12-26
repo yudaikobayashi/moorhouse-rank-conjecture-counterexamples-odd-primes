@@ -1,4 +1,4 @@
-"""Independent check of the section "The orders 2^m p" (Theorem 4, Theorem 5).
+"""Independent check of the section 6.2 (Lemma 2, Lemma 3, Theorem 4).
 
 usage: python check_family.py m p [seed]
 
@@ -212,22 +212,7 @@ def main():
             k = [lin(mu, [0, pat[1], 0, 0]), lin(mu, [pat[0], 0, pat[2], pat[3]]), zero, zero]
             compare(fam, mu, lam, k, f"pattern {pat}")
             assert fam.predict(mu, lam, k)[2] == [1 - a for a in pat]
-    # Theorem 5: more rows
-    r = min(q, p)
-    if r >= 5:
-        r = min(r, 6)
-        mu, lam = list(range(r)), list(range(r))
-        k = [E(mu, 3) if i == 1 else zero for i in range(r)]
-        M = fam.incidence(fam.rows(mu, lam, k))
-        fam.check_net(M)
-        def rk(C):
-            return rank_mod(M[np.concatenate([np.arange(a * n, (a + 1) * n) for a in C])], p)
-        a, b = rk([0, 1, 2, 3, r]), rk([0, 1, 2, r])
-        assert a - b == n - 5
-        full = tuple(range(r + 1))
-        d = [(r + 1) * n - rk(full)] + [r * n - rk([x for x in full if x != i]) for i in full]
-        print(f"  extension: {r+1}-net of order {n} (axioms checked) contains the 5-net with ranks "
-              f"{a}, {b}; dim N of the {r+1}-net {d[0]}, omitting each class {d[1:]}")
     print("  all comparisons agree")
 
-main()
+if __name__ == "__main__":
+    main()

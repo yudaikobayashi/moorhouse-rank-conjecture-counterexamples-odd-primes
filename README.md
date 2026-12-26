@@ -9,13 +9,15 @@ So rank_p 𝒩 − rank_p 𝒩′ = n − 5 < n − 4 = n − k + 1 for k = 5.
 
 **Theorem 2.** 𝒩 has no transversal (no set of n points that meets every line once). So 𝒩 does not extend to a 6-net, and it does not lie in an affine plane.
 
+**More generally** (§6): for every odd k ≥ 5 the conjecture fails for k-nets, at the orders 2^m p with 2^m ≥ k − 1 and p ≥ k − 1. For the orders 8p, 16p, … (p ≥ 5) there are violating 5-nets that do extend: a 6-net of order 40 and a 9-net of order 88 contain 5-nets that violate the inequality. We do not know whether one of these nets lies in an affine plane.
+
 ## Which conjecture is refuted, and which is not
 
 | form | source | effect of Theorem 1 |
 |---|---|---|
-| Any k-net N_k of order n, any (k − 1)-subnet N_{k−1}, any prime p with p² ∤ n: rank_p N_k − rank_p N_{k−1} ≥ n − k + 1 | [M91a, Conjecture 1.1], [M91b, Conjecture 1]; for p ∥ n [M93, Main Conjecture] | **False for every prime p ≥ 5**, at n = 4p, k = 5. It was known to be false for p = 2, n = 10, k = 4 (Howard–Myrvold) |
+| Any k-net N_k of order n, any (k − 1)-subnet N_{k−1}, any prime p with p² ∤ n: rank_p N_k − rank_p N_{k−1} ≥ n − k + 1 | [M91a, Conjecture 1.1], [M91b, Conjecture 1]; for p ∥ n [M93, Main Conjecture] | **False for every prime p ≥ 5**, at n = 4p, k = 5, and at every order n = 2^m p, m ≥ 2 (§6). It was known to be false for p = 2, n = 10, k = 4 (Howard–Myrvold) |
 | The same for nets of prime order n = p | [M06, Conjecture 1.2], [M10, Conjecture 1.3] | Not affected |
-| The same for nets completable to an affine plane, p ∥ n | revised conjecture, [HM-page], December 2009 | Not affected, by Theorem 2 |
+| The same for nets completable to an affine plane, p ∥ n | revised conjecture, [HM-page], December 2009 | Not affected. 𝒩 does not lie in an affine plane (Theorem 2); for the nets of §6 we do not know whether they do |
 
 rank_p is the rank over F_p of the point–line incidence matrix. A k-net of order n has n² points and k parallel classes of n lines each; every line has n points, and lines of different classes meet in exactly one point. The conjecture has no restriction on k. The 1991 paper says explicitly that it is posed for any net, "regardless of whether N is completable to an affine plane", and that extendability is not relevant to it. Since n = 4p and p is odd, p ∥ n. So 𝒩 satisfies every assumption of the original form.
 
@@ -25,7 +27,7 @@ The weaker bound obtained by adding up the conjectured inequalities, rank_p 𝒩
 
 In support of the conjecture, [M91a, Section 3] lists computed ranks. The nets in its Tables 1–3 (p ∥ n) come from difference matrices over finite groups, with orders 3, 5, 7, 12, 13, 15, 21, 24, 33 and 39; the only orders 4p with p odd that occur in the tables are 12 (p = 3) and 44 (p = 11, a net whose rank is the largest possible). The paper does not name the groups. We found no published p-rank computation for 5-nets from difference matrices over dihedral groups of order 4p, and no counterexample for an odd prime. Some relevant papers were not accessible to us (listed below), above all Peeters (1995), which treats p-ranks of net graphs and applies them to the conjecture. So this is not a claim of priority.
 
-Status: hand proofs below. The nets were also built and checked by computer for p = 5, 7, 11, 13. Derivations and programs were made by AI (Claude, Anthropic). Not peer reviewed, not formalised.
+Status: hand proofs below. The nets were also built and checked by computer, for the orders 20, 28, 44, 52 (§5) and 20, 28, 40, 44, 56, 80, 88 (§6). Derivations and programs were made by AI (Claude, Anthropic). Not peer reviewed, not formalised.
 
 ## 1. Construction
 
@@ -125,7 +127,7 @@ Let T be a transversal, |T| = 4p, and let t(Q) be the number of its points over 
 
 A line of a sixth parallel class would be a transversal, so 𝒩 does not extend to a 6-net. ∎
 
-In particular the difference matrix has no fifth row. The argument does not depend on the k_i and λ_i: it applies to every 5-net of this shape. So for these nets Theorem 1 cannot say anything about the revised conjecture. Other 5-nets that violate the original conjecture do extend further: see §6 (orders 2^m p with m ≥ 3).
+In particular the difference matrix has no fifth row. The argument does not depend on the k_i and λ_i: it applies to every 5-net of this shape. So for these nets of order 4p Theorem 1 cannot say anything about the revised conjecture. Violating 5-nets of other orders can extend: see Corollary 6 in §6 for a 6-net of order 40 and a 9-net of order 88 that contain such 5-nets.
 
 ## 5. Computer check
 
@@ -207,40 +209,84 @@ Fix a row l and subtract λ_l times the first equation from the second. With d_i
 
 The number u_2 is also explicit. Let d ≠ 0 satisfy Σ d_i λ_i^a = 0 for a = 0, 1, 2. By (6.2) and the constant term, u_2 = 1 if and only if there are a_i ∈ F with Σ d_i k_i = Σ a_i ε_i and Σ d_i λ_i k_i = Σ a_i λ_i ε_i on V, and Σ_i (d_i k_i² − 2a_i ε_i k_i) is constant on V. For instance u_2 = 1 for k_i = g + λ_i h with any g, h : V → F.
 
-### 6.3 Counterexamples of order 2^m p
+### 6.3 Violating nets that extend
 
-**Theorem 5.** Let p ≥ 5 be a prime, m ≥ 2, q = 2^m and n = qp.
+Now take one special choice with any number of rows: 4 ≤ r ≤ min(q, p), any distinct μ_1, …, μ_r and λ_1, …, λ_r,
 
-1. There is a 5-net of order n with p-rank 5n − 8 that has a 4-subnet of p-rank 4n − 3. So the conjecture for arbitrary nets fails at k = 5 for every order 2^m p, m ≥ 2, p ≥ 5.
-2. For m ≥ 3 such a 5-net can be chosen inside a net of order n with min(q, p) + 1 ≥ 6 classes.
-3. If q ≤ p, the net of the family with r = q rows and the class ∞ has no transversal.
+k_2 = ε_4, and k_i = 0 for all i ≠ 2.
 
-*Proof.* (1) Take four rows, k_2 = ε_4, k_1 = k_3 = k_4 = 0. All k_i lie in S_K, and t_4 = c^{(4)}_2 ≠ 0; so u_1 = 2 and s_4 = 0, and Theorem 4 gives dim N = 8 for K ∪ ∞ and 3 for T_4 ∪ ∞. (2) Add rows with further distinct μ_i and λ_i and any k_i. (3) As in §4, (j, ω, eτ^z) ↦ (j, e) maps the lines of the net onto the lines of AG(2, q), and here all q + 1 parallel classes occur. If t(Q) is the number of points of a transversal over a point Q, the sum of t over every line of AG(2, q) is p. Adding over the q + 1 lines through Q gives (q + 1)p = qp + q t(Q), so t(Q) = p/q, which is not an integer. ∎
+Let ℳ_r be the resulting (r + 1)-net with the classes ∞, 1, …, r. For q = 4 = r and λ = (0, 1, 2, 3) it is the net 𝒩 of §1. Write C(s, 2) = s(s − 1)/2 and f(s) = ⌊s²/4⌋.
 
-For the net in the proof of (1), t_1 = t_2 = t_3 = 0. So s_1 = s_2 = s_3 = 1, u_2 = 0 by Theorem 4(2), and the other four 4-subnets have rank 4n − 5, as in Theorem 1.
+**Theorem 5.** Let A be a set of a ≥ 3 rows of ℳ_r.
 
-**What this changes for extendability.** The counterexamples of order 4p in §1 are maximal nets (Theorem 2). By Theorem 5(2) this is not a general feature: for the orders 8p, 16p, … there are violating 5-nets that extend to a 6-net. We do not know whether one of them lies in an affine plane, so the revised conjecture (nets completable to an affine plane, p ∥ n) is not affected.
+| A | dim N_A | dim N_{A∪∞} |
+|---|---|---|
+| 2 ∉ A | C(a, 2) | a + 2f(a − 1) |
+| 2 ∈ A, 4 ∉ A | a − 1 + C(a − 2, 2) | a + 2f(a − 2) |
+| 2, 4 ∈ A | 2a − 3 + C(a − 3, 2) | a + 2f(a − 2) + 2 |
+
+Among all pairs (subnet of ℳ_r, omitted class), the conjectured inequality fails exactly for the subnets A ∪ ∞ with 2, 4 ∈ A and a ≥ 4 even, when the row 4 is omitted. There, with k = a + 1, the difference of the ranks is n − k, one less than the conjectured n − k + 1.
+
+*Proof.* We determine U_d = U_d(A) and use (6.1). Note that dim U_0 = a − 1, and that for a set B of b rows the space {c ∈ F^B : Σ c_i λ_i^e = 0 for e = 0, …, d} has dimension max(b − 1 − d, 0) (Vandermonde). If c is such a vector for B = A ∖ {2}, then (c_i z^d)_i is a relation in Λ_{ε^d}(A) for every d ≤ p − 1, since k_i = 0 for i ≠ 2 and Σ_i c_i (z + λ_i ω)^d = 0; so c ∈ U_d(A). The same holds with B = A if 2 ∉ A.
+
+*2 ∉ A.* By Lemma 3(1) and the last remark, dim U_d = max(a − 1 − d, 0).
+
+*2 ∈ A, 4 ∉ A.* For c ∈ U_1, Lemma 3(2) gives c_2 ε_4 ∈ S_A, so c_2 = 0. As U_d ⊂ U_1 for d ≥ 1, dim U_d = max(a − 2 − d, 0) for d ≥ 1.
+
+*2, 4 ∈ A.* The condition on the k_i in Lemma 3(2) is satisfied, so dim U_1 = a − 2. For an element of Λ_1(A) of maximal degree 2 the equations (6.2) hold with the sums over A. The first gives c′_4 = −2c_2 and c′_i = 0 for i ≠ 4; the second then gives 2c_2(λ_2 − λ_4)ε_4 = 0, so c_2 = 0. As U_d ⊂ U_2 for d ≥ 2, dim U_d = max(a − 2 − d, 0) for d ≥ 2.
+
+Since (s − 1) + (s − 3) + … = f(s) (positive terms), these values and (6.1) give the table. All degrees that occur are ≤ a − 1 ≤ p − 1. In the same way, or directly, one or two rows give dim N_A = a − 1 and dim N_{A∪∞} = a.
+
+*Increments.* Use f(s) − f(s − 1) = ⌊s/2⌋. The bound for A ∪ ∞ is a. Omitting ∞ is Theorem 3(3), or the table. Omitting a row from A ∪ ∞:
+if 2 ∉ A: 1 + 2⌊(a − 1)/2⌋ ≤ a;
+if 2 ∈ A, 4 ∉ A: 1 for the row 2, and 1 + 2⌊(a − 2)/2⌋ ≤ a − 1 for another row;
+if 2, 4 ∈ A: 3 for the row 2; for a row i ≠ 2, 4 it is 1 + 2⌊(a − 2)/2⌋ ≤ a − 1 if a ≥ 4, and 5 − 2 = 3 if a = 3; for the row 4 it is 3 + 2⌊(a − 2)/2⌋, which is a for odd a and **a + 1 for even a**.
+Omitting a row from A (the bound is a − 1): a − 1 if 2 ∉ A; if 2 ∈ A, 4 ∉ A, 1 for the row 2 and a − 2 for another row; if 2, 4 ∈ A, a − 1 for the row 4, 2 for the row 2, and for another row a − 2 if a ≥ 4 and 3 − 1 = 2 if a = 3. For a ≤ 2 all increments are 1, and 0 for a single class. ∎
+
+**Corollary 6.** Let p be an odd prime, m ≥ 2, q = 2^m, n = qp, and let k be odd with 5 ≤ k ≤ min(q, p) + 1.
+
+1. There is a k-net of order n with a (k − 1)-subnet such that the difference of the p-ranks is n − k. So for every odd k ≥ 5 the conjecture for arbitrary nets fails for k-nets, at infinitely many orders and for every prime p ≥ k − 1. For k = 5 it fails for every order 2^m p with m ≥ 2, p ≥ 5; the p-ranks are 5n − 8 and 4n − 3.
+2. If k ≤ min(q, p), this k-net lies in a net of order n with min(q, p) + 1 classes. In particular, for m ≥ 3 and p ≥ 5 there are violating 5-nets that extend to a 6-net, for instance at order 40; and for q = 2^m ≥ 8 and p ≥ q there is a (q + 1)-net of order qp that contains a violating 5-net, for instance a 9-net of order 88.
+3. If q ≤ p, every net of the family with r = q rows and the class ∞ has no transversal. In particular ℳ_q is a maximal net.
+
+*Proof.* (1) and (2): Theorem 5 for a = k − 1 and r = min(q, p). For k = 5 the dimensions are 4 + 2f(2) + 2 = 8 and 3 + 2f(1) = 3. (3) As in §4, (j, ω, eτ^z) ↦ (j, e) maps the lines of the net onto the lines of AG(2, q), and all q + 1 parallel classes occur. Let t(Q) be the number of points of a transversal over the point Q. The sum of t over every line of AG(2, q) is p. Adding over the q + 1 lines through Q gives (q + 1)p = qp + q t(Q), so t(Q) = p/q, which is not an integer. ∎
+
+**What this means for extendability.** The counterexamples of order 4p in §1 are maximal nets (Theorem 2), but this is not a general feature of violating nets. A violating 5-net can have n pairwise disjoint transversals, and it can lie in a net with many more classes. So a hypothesis such as "the net has a transversal" or "the net extends to a net with K classes", for a fixed K, does not save the original conjecture. The revised conjecture (nets completable to an affine plane, p ∥ n) is not affected: we do not know whether any net of this section lies in an affine plane. The nets here have at most min(q, p) + 1 ≤ √n + 1 classes.
 
 **Where the second lost dimension comes from.** Let K be any set of rows for which the rows ε(u_i) are independent. For c ∈ U_1(K) write Σ_l c_l β_l = Σ_l a_l(c) ε_l with β_l = ε_l b_l; the a_l(c) are unique. Then U_1(K ∖ i) = {c ∈ U_1(K) : c_i = 0, a_i(c) = 0}. So omitting a row can lower dim U_1 by 2, and by (6.1) dim U_1 counts twice when ∞ is present. For an abelian group the ε_l are replaced by the constants, which do not depend on K; the condition a_i(c) = 0 disappears, and only one dimension can be lost.
 
-**Groups of order 4p, and p = 3.** For p ≥ 5 the dihedral group is the only non-abelian group of order 4p with a difference matrix of three or more rows: the Sylow p-subgroup is normal, a cyclic Sylow 2-subgroup excludes a third row, and Z_2² can act on Z_p non-trivially in only one way up to automorphism. For p = 3 the group A_4 also has difference matrices with three rows. For p = 3 the family has no four rows. The dihedral group of order 12 does have difference matrices with four rows (3456 normalised ones, up to the order of the last two rows; none with five), but in all of them the 5-net and its five 4-subnets have only the constant relations; every net of a difference matrix over a group of order 12 satisfies the conjecture for p = 3 (Theorem CT4 of the [note on central translations](https://github.com/yudaikobayashi/projective-planes-moorhouse-rank-conjecture/blob/main/notes/nets-with-central-translations-order-4p.md)).
+**Groups of order 4p, and p = 3.** For p ≥ 5 the dihedral group is the only non-abelian group of order 4p with a difference matrix of three or more rows: the Sylow p-subgroup is normal, a cyclic Sylow 2-subgroup excludes a third row, and Z_2² can act on Z_p non-trivially in only one way up to automorphism. (For p ≥ 5 §1 gives four rows.) For p = 3 the group A_4 also has difference matrices with three rows. For p = 3 the family has no four rows. The dihedral group of order 12 does have difference matrices with four rows (3456 normalised ones, up to the order of the last two rows; none with five), but in all of them the 5-net and its five 4-subnets have only the constant relations; every net of a difference matrix over a group of order 12 satisfies the conjecture for p = 3 (Theorem CT4 of the [note on central translations](https://github.com/yudaikobayashi/projective-planes-moorhouse-rank-conjecture/blob/main/notes/nets-with-central-translations-order-4p.md)).
 
-**Not determined.** For five and more rows of the family we have no complete list of dimensions, and we do not know whether the conjectured bound can be missed by more than 1.
+**Not determined.** For five or more rows and general k_i we have no list of dimensions. We do not know whether the conjectured bound can be missed by more than 1, or, for odd p, for a net with an even number k ≥ 6 of classes; for four rows, and for the nets ℳ_r, neither happens.
 
 ### 6.4 Computer check
 
-`code/check_family.py m p` was written from the formulas above, without reading the programs of the first derivation. It realises G by pairs (e, z ↦ ±z + t), checks the net axioms on the incidence matrix, computes the p-rank of all 31 sets of classes by elimination, and compares them with Theorem 4, where u_1, u_2 and s_i are computed from their definitions in 6.2. The runs contain the net of Theorem 5(1), k = 0, random k_i : V → F, random k_i ∈ S_K, k_i = g + λ_i h, mixed cases, and prescribed sets of violating rows, with random μ_i and λ_i. All values agree, and all of u_1 = 0, 1, 2 and u_2 = 0, 1 occur.
+The two programs were written from the formulas above, without reading the programs of the first derivation. They realise G by pairs (e, z ↦ ±z + t) and check the net axioms on the incidence matrix (every line has n points, two lines of different classes meet in exactly one point).
 
-| p | m | n | nets | rank_p of the 5-net of Theorem 5(1) | omit row 4 | omit another class | conjectured difference | difference, omitting row 4 | larger net of Theorem 5(2) that was checked |
-|---|---|---|---|---|---|---|---|---|---|
-| 5 | 2 | 20 | 18 | 92 | 77 | 75 | ≥ 16 | **15** | – |
-| 7 | 2 | 28 | 18 | 132 | 109 | 107 | ≥ 24 | **23** | – |
-| 11 | 2 | 44 | 18 | 212 | 173 | 171 | ≥ 40 | **39** | – |
-| 5 | 3 | 40 | 18 | 192 | 157 | 155 | ≥ 36 | **35** | 6-net |
-| 7 | 3 | 56 | 18 | 272 | 221 | 219 | ≥ 52 | **51** | 7-net |
-| 5 | 4 | 80 | 3 | 392 | 317 | 315 | ≥ 76 | **75** | 6-net |
+`code/check_family.py m p` (Theorem 4) computes the p-rank of all 31 sets of classes of nets with four rows by elimination and compares them with the table, where u_1, u_2 and s_i are computed from their definitions in 6.2. The nets are ℳ_4, k = 0, random k_i : V → F, random k_i ∈ S_K, k_i = g + λ_i h, mixed cases, and prescribed sets of violating rows, with random μ_i and λ_i. For the orders 20, 28, 44, 40, 56 (18 nets each) and 80 (3 nets) all values agree. All of u_1 = 0, 1, 2 and u_2 = 0, 1 occur.
 
-Each run takes less than a minute. The output is in `code/check_family.out`. The statement on the four-row matrices of the dihedral group of order 12 is from a separate complete enumeration (6336 normalised orthomorphisms, 3456 orthogonal pairs, no triple).
+`code/check_extensions.py m p r` (Theorem 5) computes dim N for **every** set of classes of ℳ_r and tests every pair (subnet, omitted class). All dimensions agree with Theorem 5, and the violations are exactly the predicted ones:
+
+| n | net | k | pairs (k-subnet, class) | violations | rank_p of the k-subnet | rank_p without row 4 | difference | conjectured |
+|---|---|---|---|---|---|---|---|---|
+| 20 = 4·5 | ℳ_4, 5 classes | 5 | 5 | 1 | 92 | 77 | **15** | ≥ 16 |
+| 40 = 8·5 | ℳ_5, 6 classes | 5 | 30 | 3 | 192 | 157 | **35** | ≥ 36 |
+| | | 6 | 6 | 0 | | | | |
+| 80 = 16·5 | ℳ_5, 6 classes | 5 | 30 | 3 | 392 | 317 | **75** | ≥ 76 |
+| | | 6 | 6 | 0 | | | | |
+| 56 = 8·7 | ℳ_7, 8 classes | 5 | 280 | 10 | 272 | 221 | **51** | ≥ 52 |
+| | | 6 | 168 | 0 | | | | |
+| | | 7 | 56 | 5 | 376 | 327 | **49** | ≥ 50 |
+| | | 8 | 8 | 0 | | | | |
+| 88 = 8·11 | ℳ_8, 9 classes | 5 | 630 | 15 | 432 | 349 | **83** | ≥ 84 |
+| | | 6 | 504 | 0 | | | | |
+| | | 7 | 252 | 15 | 600 | 519 | **81** | ≥ 82 |
+| | | 8 | 72 | 0 | | | | |
+| | | 9 | 9 | 1 | 764 | 685 | **79** | ≥ 80 |
+
+For k = 3 and k = 4 there are no violations. At order 40 the three violating 5-subnets are {∞, 1, 2, 3, 4}, {∞, 1, 2, 4, 5} and {∞, 2, 3, 4, 5}, each time with row 4 omitted; the 6-net has rank 229 = 6n − 11.
+
+Each run takes less than a minute; the outputs are `code/check_family.out` and `code/check_extensions.out`. The statement on the four-row matrices of the dihedral group of order 12 is from a separate complete enumeration (6336 normalised orthomorphisms, 3456 orthogonal pairs, no triple).
 
 ## Literature
 
@@ -272,7 +318,8 @@ Not read:
 ## Files
 
 - `code/check_net.py`, `code/check_net.out`: the independent check described above and its output.
-- `code/check_family.py`, `code/check_family.out`: the check of §6 (orders 2^m p) and its output.
+- `code/check_family.py`, `code/check_family.out`: check of Theorem 4 (all ranks for four rows, orders 2^m p).
+- `code/check_extensions.py`, `code/check_extensions.out`: check of Theorem 5 (violating nets that extend, all sets of classes). It imports `check_family.py`.
 - `code/first_derivation.py`: the program of the first derivation (pure Python; argument p). It builds the net and computes the two ranks.
 
 Related: [projective-planes-moorhouse-rank-conjecture](https://github.com/yudaikobayashi/projective-planes-moorhouse-rank-conjecture) (the revised conjecture and the nonexistence of planes of order 4p; nets of order 4p with central translations).
