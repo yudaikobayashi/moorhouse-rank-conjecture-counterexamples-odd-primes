@@ -1,0 +1,10 @@
+D_12 = Z_3 x| Z_2^2: 6336 normalised orthomorphisms, 3456 difference matrices with four rows (unordered u_3, u_4)  (3s)
+   d(K u inf) values: {4: 3456}; increments of stage 5 for a row: {1: 13824} (allowed 4)
+   dim U values: {0: 3456}; matrices whose U contains a vector of weight 2: 0 (Lemma S: 0)
+   violated stages (number of classes, omitted class): none
+   (85s)
+Z_3 x Z_2^2: 16512 normalised orthomorphisms, 32256 difference matrices with four rows (unordered u_3, u_4)  (101s)
+   random sample of 3000 of them
+   d(K u inf) values: {7: 3000}; increments of stage 5 for a row: {2: 12000} (allowed 4)
+   violated stages (number of classes, omitted class): none
+   (169s)
