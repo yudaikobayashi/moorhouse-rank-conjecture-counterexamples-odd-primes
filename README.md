@@ -21,7 +21,9 @@ rank_p is the rank over F_p of the point–line incidence matrix. A k-net of ord
 
 The weaker bound obtained by adding up the conjectured inequalities, rank_p 𝒩 ≥ kn − k(k − 1)/2, holds for 𝒩 (8 ≤ 10). It also holds for the Howard–Myrvold net, with equality (6 = 6). Only the step from 𝒩′ to 𝒩 fails. The case p = 3 stays open here.
 
-**Relation to known counterexamples.** Moorhouse's page and his slides of September 2010 call the Howard–Myrvold 4-net of order 10 (p = 2) the first known counterexample. That net does not extend to a 5-net. We found no counterexample for an odd prime in the sources listed at the end. Several relevant papers were not accessible to us, so this is not a claim of priority.
+**Relation to known counterexamples.** The counterexamples we found in the literature all have order 10, with p = 2 and k = 4. The first is due to Howard and Myrvold (2010); Moorhouse's page (December 2009) and his slides of September 2010 call it the first known counterexample. Delisle (thesis, 2010) enumerated the pairs of orthogonal Latin squares of order 10 of dimension at most 35 and found six of dimension 34, up to main class equivalence, which are counterexamples; Bright, Keita and Stevens (2025) confirmed the count by an independent computation. None of the six pairs extends to a triple. There are no others with n = 10, p = 2, k = 4: dimension 33 does not occur, lower values are excluded by Howard, and dimension 35 gives the difference 35 − 28 = 7 allowed by the conjecture.
+
+In support of the conjecture, [M91a, Section 3] lists computed ranks. The nets in its Tables 1–3 (p ∥ n) come from difference matrices over finite groups, with orders 3, 5, 7, 12, 13, 15, 21, 24, 33 and 39; the only orders 4p with p odd that occur in the tables are 12 (p = 3) and 44 (p = 11, a net whose rank is the largest possible). The paper does not name the groups. We found no published p-rank computation for 5-nets from difference matrices over dihedral groups of order 4p, and no counterexample for an odd prime. Some relevant papers were not accessible to us (listed below), above all Peeters (1995), which treats p-ranks of net graphs and applies them to the conjecture. So this is not a claim of priority.
 
 Status: hand proofs below. The nets were also built and checked by computer for p = 5, 7, 11, 13. Derivations and programs were made by AI (Claude, Anthropic). Not peer reviewed, not formalised.
 
@@ -244,23 +246,28 @@ Each run takes less than a minute. The output is in `code/check_family.out`. The
 
 Read for this note (the statements of the conjecture and what is said about counterexamples):
 
-- [M91a] G. E. Moorhouse, *Bruck nets, codes, and characters of loops*, Des. Codes Cryptogr. 1 (1991) 7–29, [author's version](https://ericmoorhouse.org/pub/loop1.pdf). Conjecture 1.1, the remarks after it, and the statement on the p-rank of 3-nets (Theorem 4.2, as given in the abstract).
+- [M91a] G. E. Moorhouse, *Bruck nets, codes, and characters of loops*, Des. Codes Cryptogr. 1 (1991) 7–29, [author's version](https://ericmoorhouse.org/pub/loop1.pdf). Conjecture 1.1, the remarks after it, and the statement on the p-rank of 3-nets (Theorem 4.2, as given in the abstract). Section 3 (Tables 1–5, computed rank sequences).
 - [M91b] G. E. Moorhouse, *Codes of nets with translations*, in: Advances in Finite Geometries and Designs, Oxford Univ. Press, 1991, 327–336, [PDF](https://ericmoorhouse.org/pub/james.pdf). Conjecture 1. Its Corollary 4 proves the conjecture for translation nets with an abelian translation group; 𝒩 is not such a net.
 - [M93] G. E. Moorhouse, *On codes of Bruck nets and projective planes*, 1993, 237–242, [PDF](https://ericmoorhouse.org/pub/dp.pdf). Main Conjecture (p ∥ n); "any subnet" means omitting one of the k classes.
 - [M06] G. E. Moorhouse, *Ranks of nets*, Quasigroups Related Systems 14 (2006) 61–72, [PDF](https://ericmoorhouse.org/pub/qrs.pdf). Prime order only.
 - [M10] G. E. Moorhouse, *Codes of nets and projective planes*, Contemp. Math. 523 (2010) 207–216, [PDF](https://ericmoorhouse.org/pub/4nets.pdf). Prime order only.
 - [HM-page] G. E. Moorhouse, *The Howard–Myrvold 4-net of order 10*, revised December 2009, [page](https://ericmoorhouse.org/pub/howard_myrvold.html). The revised conjecture is printed there with "<=" where ≥ is meant.
 - G. E. Moorhouse, slides [*p-Ranks of nets*](https://ericmoorhouse.org/slides/quasigp.pdf) and [*Projective planes and their substructures*](https://ericmoorhouse.org/slides/planes_and_substructures.pdf) (PDF dated September 2010).
-- [Orthogonal Latin squares of order ten with two relations](https://arxiv.org/abs/2509.09633) (2025), the passages on nets and on Howard's work. It cites Howard–Myrvold and mentions no other counterexample.
+- S. T. Dougherty, *Nets and their codes*, Ph.D. thesis, Lehigh University, 1992 (linked from the [author's list of publications](https://sites.google.com/site/professorstevendougherty/publications)); the sections on the codes of nets and all passages on the conjecture. It restates the conjecture in terms of the code generated by differences of parallel lines, and gives no counterexample. The article with the same title (Des. Codes Cryptogr. 3 (1993) 315–331) was not read.
+- C. Bright, A. Keita, B. Stevens, [*Orthogonal Latin squares of order ten with two relations: a SAT investigation*](https://arxiv.org/abs/2509.09633) (2025): the passages on Howard's and Delisle's results, and the count of the nets of rank 34 and 35. It mentions no counterexample of another order.
+- M. J. Gill, I. M. Wanless, [*Pairs of MOLS of order ten satisfying non-trivial relations*](https://arxiv.org/abs/2204.10996) (2022): searched for ranks and the conjecture; order 10 and p = 2 only.
 
-We also looked through the titles of the 52 works that OpenAlex lists as citing [M91a]. No title suggests a counterexample for an odd prime.
+We also went through the titles of the 52 works that OpenAlex lists as citing [M91a], and searched the text of those that were relevant and freely available. We found no counterexample for an odd prime.
 
 Not read:
 
-- L. Howard, W. Myrvold, *A counterexample to Moorhouse's conjecture on the rank of nets*, Bull. Inst. Combin. Appl. 60 (2010) 101–105 (used only through Moorhouse's page and our recomputation).
-- L. Howard, *Nets of order 4m + 2: linear dependence and dimensions of codes*, thesis, University of Victoria, 2009 (the repository refused access).
-- R. Peeters, *On the p-ranks of net graphs*, 1995 (not accessible).
-- S. T. Dougherty, *Nets and their codes*, 1993; E. F. Assmus Jr., A. A. Drisko, *Binary codes of odd-order nets*, 1999; P. Dukes, L. Howard, *Group divisible designs in MOLS of order ten*, 2014.
+- L. Howard, W. Myrvold, *A counterexample to Moorhouse's conjecture on the rank of nets*, Bull. Inst. Combin. Appl. 60 (2010) 101–105. Only the summary in zbMATH, Moorhouse's page and our recomputation were used.
+- L. Howard, *Nets of order 4m + 2: linear dependence and dimensions of codes*, thesis, University of Victoria, 2009. Abstract only; the code is taken over F_2.
+- E. Delisle, *The search for a triple of mutually orthogonal Latin squares of order ten: looking through pairs of dimension thirty-five and less*, thesis, University of Victoria, 2010. Abstract only.
+- R. Peeters, *On the p-ranks of net graphs*, Des. Codes Cryptogr. 1995. Only the zbMATH review.
+- E. F. Assmus Jr., A. A. Drisko, *Binary codes of odd-order nets*, Des. Codes Cryptogr. 1999. Only the zbMATH review. It concerns p = 2 and odd n, where the rank is always (n − 1)k + 1 by [M91a, Proposition 2.1].
+- P. Dukes, L. Howard, *Group divisible designs in MOLS of order ten*, Des. Codes Cryptogr. 71 (2014) 283–291. Only the zbMATH review; order 10 and p = 2.
+- D. Hachenberger, D. Jungnickel, *Translation nets: a survey*, Discrete Math. 106/107 (1992) 231–242. Only the zbMATH review.
 
 ## Files
 
