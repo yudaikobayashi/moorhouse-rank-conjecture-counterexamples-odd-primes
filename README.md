@@ -123,7 +123,7 @@ Let T be a transversal, |T| = 4p, and let t(Q) be the number of its points over 
 
 A line of a sixth parallel class would be a transversal, so 𝒩 does not extend to a 6-net. ∎
 
-In particular the difference matrix has no fifth row. The argument does not depend on the k_i and λ_i: it applies to every 5-net of this shape. So for these nets Theorem 1 cannot say anything about the revised conjecture. We do not know whether other 5-nets that violate the original conjecture extend further.
+In particular the difference matrix has no fifth row. The argument does not depend on the k_i and λ_i: it applies to every 5-net of this shape. So for these nets Theorem 1 cannot say anything about the revised conjecture. Other 5-nets that violate the original conjecture do extend further: see §6 (orders 2^m p with m ≥ 3).
 
 ## 5. Computer check
 
@@ -139,6 +139,106 @@ In particular the difference matrix has no fifth row. The argument does not depe
 The transposed matrix gives the same ranks. Adding the all-one word changes nothing, since it is the sum of the lines of a class; so working modulo that word lowers all ranks by 1 and leaves the differences unchanged. For p = 5, 7 a second elimination routine (pure Python, sparse) gives the same ranks. The 3-subnets have dim N = 3 exactly for the row triples {1, 2, 4}, {1, 3, 4}, {2, 3, 4}, and dim N = 2 otherwise. Controls: the Howard–Myrvold net (34, and 28 four times, over F_2) and five classes of AG(2, 7) (25, and 22 five times: equality in the conjecture).
 
 `python code/check_net.py 5 7 11 13` takes about ten seconds. For the first control, give a saved copy of [HM-page] as the first argument.
+
+## 6. The orders 2^m p, and all ranks for four rows
+
+The construction of §1 is the case m = 2 of a family of nets of order 2^m p. For four rows of this family the relation spaces of all subnets can be determined. The proofs are by hand and use only §2 and this section.
+
+### 6.1 The family
+
+Let m ≥ 2, q = 2^m, p an odd prime, F = F_p, n = qp; then p ∥ n. Let V = E = F_q, written additively as elementary abelian 2-groups, and let ε : E → {±1} be a non-trivial character. Let
+
+G = Z_p ⋊ E = {e τ^z : e ∈ E, z ∈ F}, e^{−1} τ e = τ^{ε(e)}.
+
+So G ≅ Z_2^{m−1} × D with D dihedral of order 2p; for m = 2 this is the group of §1. Choose pairwise distinct μ_1, …, μ_r ∈ F_q, pairwise distinct λ_1, …, λ_r ∈ F (so r ≤ min(q, p)) and arbitrary functions k_1, …, k_r : V → F. For x = (j, ω) ∈ X = V × F put
+
+ε_i(j) = ε(μ_i j), β_i(j, ω) = λ_i ω + k_i(j), u_i(j, ω) = (μ_i j) τ^{ε_i(j) β_i(j, ω)}.
+
+As in §1, the points are (x, y) ∈ X × G, the line of (x, y) in class ∞ is x, and its line in class i has the label y u_i(x). (§1 is q = 4 with the four matrices μ_i given there and λ = (0, 1, 2, 3).)
+
+**Lemma 2.** This is an (r + 1)-net of order n, and y ↦ hy (h ∈ G) are central translations with direction ∞. The functions ε_1, …, ε_r are linearly independent over F.
+
+*Proof.* From τ^b g = g τ^{ε(g)b} for g ∈ E we get u_l^{−1}u_i = ((μ_i − μ_l)j) τ^{ε_i(β_i − β_l)}. For i ≠ l the E-part determines j, and then the exponent ±((λ_i − λ_l)ω + k_i(j) − k_l(j)) determines ω. So x ↦ u_l^{−1}u_i is a bijection X → G, and the proof of Lemma 1 applies. If ψ is a non-trivial character of E, then μ ↦ ψ(μ ·) is an injective homomorphism from F_q to the characters of V. So for each such ψ the functions ψ(μ_i j) are r distinct characters of V, and these are independent over F because p ∤ |V|. ∎
+
+**§2 for G.** The statements (A), (B), (C) of §2 and Theorem 3(1), (2) hold for G, with the same proofs, for rows for which ψ(u_1), …, ψ(u_r) are independent over F for every non-trivial character ψ of E; "the two characters with χ(c) = −1" becomes "all characters χ ∉ {1, ε}". (The characters of E have values ±1 ∈ F, p ∤ |E|, and D = τ − τ^{−1} commutes with e ∈ E if ε(e) = 1 and anticommutes with e if ε(e) = −1.) By Lemma 2 the hypothesis is satisfied for every set of rows of the family. So with the spaces U_d(K) of leading coefficient vectors, for every set K of r rows,
+
+{Σ c_i = 0} = U_0(K) ⊇ U_1(K) ⊇ …, dim N_K = Σ_d dim U_d(K), dim N_{K∪∞} = r + 2 Σ_{d odd} dim U_d(K).   (6.1)
+
+### 6.2 The dimensions
+
+For a set K of rows let S_K ⊂ F^V be the span of the ε_i, i ∈ K; its dimension is |K|.
+
+**Lemma 3.** Let K be a set of r rows of the family.
+
+1. Every c ∈ U_d(K) satisfies Σ_i c_i λ_i^a = 0 for a = 0, …, d. So U_d(K) = 0 for d ≥ r − 1.
+2. U_1(K) = {c ∈ F^K : Σ c_i = 0, Σ c_i λ_i = 0, Σ c_i k_i ∈ S_K}.
+
+*Proof.* Since b_i = ε_i β_i, we have ε_i z + b_i = ε_i(z + β_i). An element (φ_i) of maximal degree d ≤ p − 1 with c ≠ 0 lies in Λ_χ(K) with χ = ε^d (Theorem 3(1)), so Σ_i ε_i^d φ_i(ε_i(z + λ_i ω + k_i(j))) = 0 for all z, ω ∈ F and j ∈ V. For fixed j this is a polynomial of degree ≤ p − 1 in z and in ω, so all its coefficients are 0. Its part of total degree d is Σ_i c_i (z + λ_i ω)^d. As the binomial coefficients C(d, a), d ≤ p − 1, are not 0 in F, this gives (1); for d ≥ r − 1 the Vandermonde determinant of the λ_i gives c = 0.
+For (2), an element φ_i(z) = c_i z + c′_i lies in Λ_ε(K) iff z Σ c_i + ω Σ c_i λ_i + Σ_i (c_i k_i(j) + c′_i ε_i(j)) = 0 for all z, ω, j. ∎
+
+Now let K = {1, 2, 3, 4} (so p ≥ 5) and T_i = K ∖ {i}. Let c^{(i)} be the vector supported on T_i with Σ_l c^{(i)}_l = Σ_l c^{(i)}_l λ_l = 0. It is unique up to a factor, and its three coordinates on T_i are not 0. Put
+
+- s_i = 1 if Σ_l c^{(i)}_l k_l ∈ S_{T_i}, and s_i = 0 otherwise;
+- u_1 = dim U_1(K) ∈ {0, 1, 2} and u_2 = dim U_2(K) ∈ {0, 1}.
+
+**Theorem 4.** For four rows of the family:
+
+1. The dimensions of the relation spaces are
+
+| classes | {i, l} | {i, l, ∞} | T_i | T_i ∪ ∞ | K | K ∪ ∞ |
+|---|---|---|---|---|---|---|
+| dim N | 1 | 2 | 2 + s_i | 3 + 2s_i | 3 + u_1 + u_2 | 4 + 2u_1 |
+
+2. If u_2 = 1, then s_1 = s_2 = s_3 = s_4 = 1.
+3. The conjectured inequality holds for every subnet of the 5-net K ∪ ∞ and every class of it, except in this case: the subnet is K ∪ ∞ itself, the omitted class is a row i, u_1 = 2 and s_i = 0. Then rank_p(K ∪ ∞) − rank_p(T_i ∪ ∞) = n − 5, one less than the conjectured n − 4.
+4. If all k_i lie in S_K (for q = 4 this is always so), then u_1 = 2, and s_i = 0 if and only if t_i ≠ 0, where t_i is the coefficient of ε_i in Σ_l c^{(i)}_l k_l ∈ S_K. For suitable k_i ∈ S_K the vector (t_1, …, t_4) is any given vector of F⁴. So the set of rows whose omission violates the conjecture can be any subset of the four rows.
+
+*Proof.* (1) For two rows U_d = 0 for d ≥ 1 by Lemma 3(1). For T_i, U_2 = 0 by Lemma 3(1), and by Lemma 3(2) U_1(T_i) is spanned by c^{(i)} if s_i = 1 and is 0 otherwise. For K, U_3 = 0 and Lemma 3(1) bounds dim U_1 by 2 and dim U_2 by 1. Now use (6.1).
+(2) Let φ_i(z) = c_i z² + c′_i z + c″_i be an element of Λ_1(K) with c ≠ 0. Then Σ c_i λ_i^a = 0 for a = 0, 1, 2, so no c_i is 0. In Σ_i [c_i(z + β_i)² + c′_i ε_i (z + β_i) + c″_i] = 0 the coefficient of z (with ω⁰) and the coefficient of ω (with z⁰) are
+
+2 Σ_i c_i k_i + Σ_i c′_i ε_i = 0 and 2 Σ_i c_i λ_i k_i + Σ_i c′_i λ_i ε_i = 0 on V.   (6.2)
+
+Fix a row l and subtract λ_l times the first equation from the second. With d_i = c_i(λ_i − λ_l) this says 2 Σ_{i≠l} d_i k_i ∈ S_{T_l}. The vector d is not 0, is supported on T_l, and satisfies Σ d_i = Σ d_i λ_i = 0. So it is a multiple of c^{(l)}, and s_l = 1.
+(3) The conjecture asks for increments of dim N of at most k − 1 when a class is omitted from a k-subnet.
+{i, l} and {i, l, ∞}: the increments are 1 and 1. T_i: 1 + s_i ≤ 2. T_i ∪ ∞: 1 + 2s_i ≤ 3 for a row, 1 + s_i ≤ 3 for ∞. K: 1 + u_1 + u_2 − s_i ≤ 3, since u_1 ≤ 2 and u_2 = 1 implies s_i = 1. K ∪ ∞ without ∞: 1 + u_1 − u_2 ≤ 3. K ∪ ∞ without the row i: 1 + 2(u_1 − s_i), which is ≤ 3 unless u_1 = 2 and s_i = 0, and then it is 5; the bound is 4.
+(4) The ε_i are independent; for q = 4 they are all four characters of V, so S_K = F^V. If all k_i ∈ S_K, the last condition in Lemma 3(2) is empty, so u_1 = 2; and an element of S_K lies in S_{T_i} iff its coefficient at ε_i is 0. For the last claim take k_1 = α_2 ε_2, k_2 = α_1 ε_1 + α_3 ε_3 + α_4 ε_4, k_3 = k_4 = 0. Then t_2 = c^{(2)}_1 α_2 and t_i = c^{(i)}_2 α_i for i ≠ 2, with factors that are not 0. ∎
+
+The number u_2 is also explicit. Let d ≠ 0 satisfy Σ d_i λ_i^a = 0 for a = 0, 1, 2. By (6.2) and the constant term, u_2 = 1 if and only if there are a_i ∈ F with Σ d_i k_i = Σ a_i ε_i and Σ d_i λ_i k_i = Σ a_i λ_i ε_i on V, and Σ_i (d_i k_i² − 2a_i ε_i k_i) is constant on V. For instance u_2 = 1 for k_i = g + λ_i h with any g, h : V → F.
+
+### 6.3 Counterexamples of order 2^m p
+
+**Theorem 5.** Let p ≥ 5 be a prime, m ≥ 2, q = 2^m and n = qp.
+
+1. There is a 5-net of order n with p-rank 5n − 8 that has a 4-subnet of p-rank 4n − 3. So the conjecture for arbitrary nets fails at k = 5 for every order 2^m p, m ≥ 2, p ≥ 5.
+2. For m ≥ 3 such a 5-net can be chosen inside a net of order n with min(q, p) + 1 ≥ 6 classes.
+3. If q ≤ p, the net of the family with r = q rows and the class ∞ has no transversal.
+
+*Proof.* (1) Take four rows, k_2 = ε_4, k_1 = k_3 = k_4 = 0. All k_i lie in S_K, and t_4 = c^{(4)}_2 ≠ 0; so u_1 = 2 and s_4 = 0, and Theorem 4 gives dim N = 8 for K ∪ ∞ and 3 for T_4 ∪ ∞. (2) Add rows with further distinct μ_i and λ_i and any k_i. (3) As in §4, (j, ω, eτ^z) ↦ (j, e) maps the lines of the net onto the lines of AG(2, q), and here all q + 1 parallel classes occur. If t(Q) is the number of points of a transversal over a point Q, the sum of t over every line of AG(2, q) is p. Adding over the q + 1 lines through Q gives (q + 1)p = qp + q t(Q), so t(Q) = p/q, which is not an integer. ∎
+
+For the net in the proof of (1), t_1 = t_2 = t_3 = 0. So s_1 = s_2 = s_3 = 1, u_2 = 0 by Theorem 4(2), and the other four 4-subnets have rank 4n − 5, as in Theorem 1.
+
+**What this changes for extendability.** The counterexamples of order 4p in §1 are maximal nets (Theorem 2). By Theorem 5(2) this is not a general feature: for the orders 8p, 16p, … there are violating 5-nets that extend to a 6-net. We do not know whether one of them lies in an affine plane, so the revised conjecture (nets completable to an affine plane, p ∥ n) is not affected.
+
+**Where the second lost dimension comes from.** Let K be any set of rows for which the rows ε(u_i) are independent. For c ∈ U_1(K) write Σ_l c_l β_l = Σ_l a_l(c) ε_l with β_l = ε_l b_l; the a_l(c) are unique. Then U_1(K ∖ i) = {c ∈ U_1(K) : c_i = 0, a_i(c) = 0}. So omitting a row can lower dim U_1 by 2, and by (6.1) dim U_1 counts twice when ∞ is present. For an abelian group the ε_l are replaced by the constants, which do not depend on K; the condition a_i(c) = 0 disappears, and only one dimension can be lost.
+
+**Groups of order 4p, and p = 3.** For p ≥ 5 the dihedral group is the only non-abelian group of order 4p with a difference matrix of three or more rows: the Sylow p-subgroup is normal, a cyclic Sylow 2-subgroup excludes a third row, and Z_2² can act on Z_p non-trivially in only one way up to automorphism. For p = 3 the group A_4 also has difference matrices with three rows. For p = 3 the family has no four rows. The dihedral group of order 12 does have difference matrices with four rows (3456 normalised ones, up to the order of the last two rows; none with five), but in all of them the 5-net and its five 4-subnets have only the constant relations; every net of a difference matrix over a group of order 12 satisfies the conjecture for p = 3 (Theorem CT4 of the [note on central translations](https://github.com/yudaikobayashi/projective-planes-moorhouse-rank-conjecture/blob/main/notes/nets-with-central-translations-order-4p.md)).
+
+**Not determined.** For five and more rows of the family we have no complete list of dimensions, and we do not know whether the conjectured bound can be missed by more than 1.
+
+### 6.4 Computer check
+
+`code/check_family.py m p` was written from the formulas above, without reading the programs of the first derivation. It realises G by pairs (e, z ↦ ±z + t), checks the net axioms on the incidence matrix, computes the p-rank of all 31 sets of classes by elimination, and compares them with Theorem 4, where u_1, u_2 and s_i are computed from their definitions in 6.2. The runs contain the net of Theorem 5(1), k = 0, random k_i : V → F, random k_i ∈ S_K, k_i = g + λ_i h, mixed cases, and prescribed sets of violating rows, with random μ_i and λ_i. All values agree, and all of u_1 = 0, 1, 2 and u_2 = 0, 1 occur.
+
+| p | m | n | nets | rank_p of the 5-net of Theorem 5(1) | omit row 4 | omit another class | conjectured difference | difference, omitting row 4 | larger net of Theorem 5(2) that was checked |
+|---|---|---|---|---|---|---|---|---|---|
+| 5 | 2 | 20 | 18 | 92 | 77 | 75 | ≥ 16 | **15** | – |
+| 7 | 2 | 28 | 18 | 132 | 109 | 107 | ≥ 24 | **23** | – |
+| 11 | 2 | 44 | 18 | 212 | 173 | 171 | ≥ 40 | **39** | – |
+| 5 | 3 | 40 | 18 | 192 | 157 | 155 | ≥ 36 | **35** | 6-net |
+| 7 | 3 | 56 | 18 | 272 | 221 | 219 | ≥ 52 | **51** | 7-net |
+| 5 | 4 | 80 | 3 | 392 | 317 | 315 | ≥ 76 | **75** | 6-net |
+
+Each run takes less than a minute. The output is in `code/check_family.out`. The statement on the four-row matrices of the dihedral group of order 12 is from a separate complete enumeration (6336 normalised orthomorphisms, 3456 orthogonal pairs, no triple).
 
 ## Literature
 
@@ -165,6 +265,7 @@ Not read:
 ## Files
 
 - `code/check_net.py`, `code/check_net.out`: the independent check described above and its output.
+- `code/check_family.py`, `code/check_family.out`: the check of §6 (orders 2^m p) and its output.
 - `code/first_derivation.py`: the program of the first derivation (pure Python; argument p). It builds the net and computes the two ranks.
 
 Related: [projective-planes-moorhouse-rank-conjecture](https://github.com/yudaikobayashi/projective-planes-moorhouse-rank-conjecture) (the revised conjecture and the nonexistence of planes of order 4p; nets of order 4p with central translations).
