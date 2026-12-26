@@ -1,0 +1,6 @@
+random point sets: g_k = rho_k - rho_{k-1} failures: 0
+order 63: d=3 p=7 rows r=7 g_k=[2, 3] bound=9 = 2 rho_(d-1) - rho_(d-2) = 9; allowed 7; excess >= 2
+order 3328, r=11: d=4 p=13 rows r=11 g_k=[2, 3, 4] bound=14 = 2 rho_(d-1) - rho_(d-2) = 14; allowed 11; excess >= 3
+order 3328, r=9: d=4 p=13 rows r=9 g_k=[2, 3, 2] bound=10 = 2 rho_(d-1) - rho_(d-2) = 10; allowed 9; excess >= 1
+order 775, r=16: d=5 p=31 rows r=16 g_k=[2, 3, 4, 5] bound=20 = 2 rho_(d-1) - rho_(d-2) = 20; allowed 16; excess >= 4
+order 117, r=7: d=3 p=13 rows r=7 g_k=[2, 3] bound=9 = 2 rho_(d-1) - rho_(d-2) = 9; allowed 7; excess >= 2

@@ -1,0 +1,5 @@
+order 63 (d=3, p=7, r=7): g_k = [2, 3] lower bound for the increment 9 allowed 7 -> excess >= 2
+d=4 p=13 r=11 (GR(4,4), |R| = 256, n = 3328; needs r <= 16 unit-difference elements): lam=[6, 3, 7, 1, 2, 10, 5, 9, 11, 4] t=[0, 8, 3, 0, 1, 6, 6, 1, 3, 1] g_k=[2, 3, 4] bound 14 allowed 11 -> excess >= 3
+d=4 p=13 r=9 (GR(4,4), n = 3328; needs r <= 16 unit-difference elements): lam=[10, 5, 9, 2, 4, 12, 6, 1] t=[2, 9, 0, 1, 1, 12, 9, 5] g_k=[2, 3, 2] bound 10 allowed 9 -> excess >= 1
+d=5 p=31 r=16 (F_25, n = 775; needs r <= 25 unit-difference elements): lam=[16, 19, 10, 11, 13, 29, 18, 6, 27, 1, 22, 7, 15, 4, 28] t=[14, 20, 11, 18, 24, 30, 30, 21, 22, 11, 15, 30, 29, 20, 6] g_k=[2, 3, 4, 5] bound 20 allowed 16 -> excess >= 4
+d=3 p=13 r=7 (F_9, n = 117; needs r <= 9 unit-difference elements): lam=[4, 1, 7, 6, 5, 12] t=[11, 8, 2, 8, 5, 6] g_k=[2, 3] bound 9 allowed 7 -> excess >= 2

@@ -1,0 +1,29 @@
+Theorem 4 hypothesis: rank of (lam_i^b t_i^c)_{b+c<=2} over F_7 = 6 (need 6)
+difference matrix property: True
+net axioms (every two lines of different classes meet in exactly one point, all 28 pairs of classes): True
+tables written to order63_net_tables.txt
+incidence matrix (3969, 504)
+rank_7 of the 8-net (full elimination on the 3969 x 504 incidence matrix): 486  = 8n - 18  (4.3s)
+ranks of all 255 sets of classes computed (5.8s)
+direct incidence-matrix ranks agree for (0, 1, 2, 3, 4, 5, 6, 7) (1, 2, 3, 4, 5, 6, 7) (0, 1, 2, 3, 4, 5, 6)
+pairs (set of classes, omitted class) tested: 1016
+violations of Moorhouse's inequality rank(S) - rank(S - c) >= n - |S| + 1:
+  classes (0, 1, 2, 3, 4, 5, 7) (7 = infinity), omit 0: ranks 427 - 371 = 56 < 57  (excess 1)
+  classes (0, 1, 2, 3, 4, 6, 7) (7 = infinity), omit 0: ranks 427 - 371 = 56 < 57  (excess 1)
+  classes (0, 1, 2, 3, 5, 6, 7) (7 = infinity), omit 0: ranks 427 - 371 = 56 < 57  (excess 1)
+  classes (0, 1, 2, 4, 5, 6, 7) (7 = infinity), omit 0: ranks 427 - 371 = 56 < 57  (excess 1)
+  classes (0, 1, 3, 4, 5, 6, 7) (7 = infinity), omit 0: ranks 427 - 371 = 56 < 57  (excess 1)
+  classes (0, 2, 3, 4, 5, 6, 7) (7 = infinity), omit 0: ranks 427 - 371 = 56 < 57  (excess 1)
+  classes (0, 1, 2, 3, 4, 5, 6, 7) (7 = infinity), omit 0: ranks 486 - 432 = 54 < 56  (excess 2)
+rank of the 8-net: 486 ; without row 0: 432 ; difference 54 ; conjectured bound 56
+the eight 7-subnets and their ranks:
+  omit class 0: rank 432
+  omit class 1: rank 427
+  omit class 2: rank 427
+  omit class 3: rank 427
+  omit class 4: rank 427
+  omit class 5: rank 427
+  omit class 6: rank 427
+  omit class 7: rank 427
+dim N by number of classes: {1: [0], 2: [1], 3: [2, 3], 4: [3, 4, 5, 6], 5: [5, 6, 8], 6: [7, 8, 10, 11], 7: [9, 14], 8: [18]}
+time 17.5s

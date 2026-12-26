@@ -1,0 +1,24 @@
+G = Z_7 x| F_9: order 63 order of theta 3 |C| 3 generators [1, 7, 21]
+difference matrix: True
+tables equal to the construction: rows True  multiplication True
+net axioms: True
+dim N of the 8-net: 18  rank 486
+  classes [0, 1, 2, 3, 4, 5, 6, 7] rank direct 486  restriction 486
+  classes [1, 2, 3, 4, 5, 6, 7] rank direct 432  restriction 432
+  classes [0, 1, 2, 3, 4, 5, 7] rank direct 427  restriction 427
+  classes [1, 2, 3, 4, 5, 7] rank direct 371  restriction 371
+  classes [0, 2, 3, 6, 7] rank direct 309  restriction 309
+  classes [0, 1, 2, 3, 4, 5, 6] rank direct 427  restriction 427
+pairs tested 1016  violations 7
+  classes (0, 1, 2, 3, 4, 5, 7) (7 = inf) omit 0 : ranks 427 - 371 = 56 excess 1
+  classes (0, 1, 2, 3, 4, 6, 7) (7 = inf) omit 0 : ranks 427 - 371 = 56 excess 1
+  classes (0, 1, 2, 3, 5, 6, 7) (7 = inf) omit 0 : ranks 427 - 371 = 56 excess 1
+  classes (0, 1, 2, 4, 5, 6, 7) (7 = inf) omit 0 : ranks 427 - 371 = 56 excess 1
+  classes (0, 1, 3, 4, 5, 6, 7) (7 = inf) omit 0 : ranks 427 - 371 = 56 excess 1
+  classes (0, 2, 3, 4, 5, 6, 7) (7 = inf) omit 0 : ranks 427 - 371 = 56 excess 1
+  classes (0, 1, 2, 3, 4, 5, 6, 7) (7 = inf) omit 0 : ranks 486 - 432 = 54 excess 2
+dim N by number of classes: {1: [0], 2: [1], 3: [2, 3], 4: [3, 4, 5, 6], 5: [5, 6, 8], 6: [7, 8, 10, 11], 7: [9, 14], 8: [18]}
+monomials [(0, 0), (0, 1), (1, 0), (0, 2), (1, 1), (2, 0)]  rank of the 6x6 matrix: 6
+g_k = [2, 3]  bound 1 + sum g_k + g_{d-1} = 9  allowed 7
+order 63 net, all sets of >= 2 rows: d=3, sets 120, pairs 441, mismatches 0; c values [0, 1, 2, 3], h1 values [0, 1, 2, 3], largest excess at (K+inf, row) 2, pairs with w'>0: 0
+time 15.8s

@@ -259,7 +259,7 @@ Omitting a row from A (the bound is a − 1): a − 1 if 2 ∉ A; if 2 ∈ A, 4 
 
 **Groups of order 4p, and p = 3.** For p ≥ 5 the dihedral group is the only non-abelian group of order 4p with a difference matrix of three or more rows: the Sylow p-subgroup is normal, a cyclic Sylow 2-subgroup excludes a third row, and Z_2² can act on Z_p non-trivially in only one way up to automorphism. (For p ≥ 5 §1 gives four rows.) For p = 3 the group A_4 also has difference matrices with three rows. For p = 3 the family has no four rows. The dihedral group of order 12 does have difference matrices with four rows (3456 normalised ones, up to the order of the last two rows; none with five), but in all of them the 5-net and its five 4-subnets have only the constant relations; every net of a difference matrix over a group of order 12 satisfies the conjecture for p = 3 (Theorem CT4 of the [note on central translations](https://github.com/yudaikobayashi/projective-planes-moorhouse-rank-conjecture/blob/main/notes/nets-with-central-translations-order-4p.md)).
 
-**Not determined.** For five or more rows and general k_i we have no list of dimensions. We do not know whether the conjectured bound can be missed by more than 1, or, for odd p, for a net with an even number k ≥ 6 of classes; for four rows, and for the nets ℳ_r, neither happens.
+**Not determined.** For five or more rows and general k_i we have no list of dimensions. Within this family (action of order 2) the bound is not missed by more than 1 for four rows and for the nets ℳ_r. For actions of order d ≥ 3 both things happen: see §8 (an 8-net of order 63 that misses the bound by 2).
 
 ### 6.4 Computer check
 
@@ -386,6 +386,18 @@ The pair of squares of order 10 in this table is the one stored in SageMath, not
 - I. Janiszczak, R. Staszewski, *Isometry invariant permutation codes and mutually orthogonal Latin squares*, J. Combin. Des. (2019), [arXiv:1812.06886](https://arxiv.org/abs/1812.06886). The passage on n = 14 and its generators.
 - The SageMath Developers, `sage/combinat/designs/database.py`, [documentation](https://doc.sagemath.org/html/en/reference/combinat/sage/combinat/designs/database.html).
 - The duality argument for n = 10 is in A. Chmara's [honours project](https://carleton.ca/math/wp-content/uploads/Adam-Chmara-Honours-Project.pdf) (Carleton University), Propositions 4.2 and 4.3, which follows Howard's thesis.
+
+## 8. Odd order, an even number of classes, and failures by more than 1
+
+[`notes/centre-class-formula-and-excess.md`](notes/centre-class-formula-and-excess.md) treats difference matrices over G = Z_p ⋊ H (p ∤ |H|) where H acts on Z_p through a character of order d.
+
+- For every group G and every set K of rows, d(K ∪ ∞) = d(K) + 1 + dim H¹(G, N_K), where N_K is the space of relations (Theorem 1).
+- If the rows alone satisfy their stage, the bound is missed by at most d − 1 when the centre class is added, and a failure by e needs at least 2 + (e + 1)(e + 2)/2 rows (Theorem 3). For d = 1 (a normal p-complement) there is no failure.
+- For every d ≥ 2 there are nets with 1 + d(d + 1)/2 rows that miss the bound by at least d − 1 (Theorem 4).
+- **Order 63 = 9·7, p = 7, G = Z_7 ⋊ F_9 (d = 3):** an 8-net with rank_7 = 486 whose 7-subnet without row 0 has rank 432. The difference is 54 < 56 = n − k + 1. So for an odd prime the conjecture also fails for a net of odd order, for an even number of classes, and by 2. The group table and the 7 × 63 difference matrix are in [`code/centre-class/order63_net_tables.txt`](code/centre-class/order63_net_tables.txt). The ranks were computed by three programs written independently; all 1016 pairs (set of classes, class) were checked, and exactly 7 violate the bound.
+- By the same theorem there is a 12-net of order 3328 = 256·13 that misses the bound by at least 3 and a 17-net of order 775 = 25·31 that misses it by at least 4. These two rest on the proof only; the incidence matrices are too large for our check.
+
+For p = 2 a failure by more than 1 (§7.1) and a failure with an even number of classes (Howard–Myrvold, k = 4) were known or shown above; the statements here concern odd primes. We do not know whether any of these nets lies in an affine plane.
 
 ## Literature
 

@@ -1,0 +1,12 @@
+order 63 rows (7, 63)
+Latin square, identity 0, associative: True
+difference matrix property: True
+net axioms (28 pairs of classes, every two lines of different classes meet once): True
+rank_7 8-net                = 486  (2.8s)
+rank_7 omit row 0           = 432  (1.6s)
+rank_7 rows 0-5 + inf       = 427  (2.0s)
+rank_7 rows 1-5 + inf       = 371  (1.0s)
+rank_7 rows 0-6 (no inf)    = 427  (2.1s)
+8-net minus row 0: 54  conjectured >= 56
+7-subnet {0..5,inf} minus row 0: 56  conjectured >= 57
+time 9.5s

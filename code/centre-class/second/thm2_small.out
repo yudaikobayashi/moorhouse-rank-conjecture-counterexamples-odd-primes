@@ -1,0 +1,66 @@
+order 20 dihedral, CE net: n=20 p=5 rows=4 dim N(all classes)=8
+  order 20 dihedral, CE net: d=2, sets 11, pairs 28, mismatches 0; c values [0, 1, 2], h1 values [0, 1, 2], largest excess at (K+inf, row) 1, pairs with w'>0: 0
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 3: increment 5 > 4
+order 20 dihedral, random k (trial 0): n=20 p=5 rows=4 dim N(all classes)=8
+  order 20 dihedral, random k (trial 0): d=2, sets 11, pairs 28, mismatches 0; c values [0, 2], h1 values [0, 2], largest excess at (K+inf, row) 1, pairs with w'>0: 0
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 0: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 1: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 2: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 3: increment 5 > 4
+order 20 dihedral, random k (trial 1): n=20 p=5 rows=4 dim N(all classes)=8
+  order 20 dihedral, random k (trial 1): d=2, sets 11, pairs 28, mismatches 0; c values [0, 1, 2], h1 values [0, 1, 2], largest excess at (K+inf, row) 1, pairs with w'>0: 0
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 1: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 2: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 3: increment 5 > 4
+order 20 dihedral, searched rows: n=20 p=5 rows=3 dim N(all classes)=3
+  order 20 dihedral, searched rows: d=2, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 28 dihedral, CE net: n=28 p=7 rows=4 dim N(all classes)=8
+  order 28 dihedral, CE net: d=2, sets 11, pairs 28, mismatches 0; c values [0, 1, 2], h1 values [0, 1, 2], largest excess at (K+inf, row) 1, pairs with w'>0: 0
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 3: increment 5 > 4
+order 28 dihedral, random k (trial 0): n=28 p=7 rows=4 dim N(all classes)=8
+  order 28 dihedral, random k (trial 0): d=2, sets 11, pairs 28, mismatches 0; c values [0, 2], h1 values [0, 2], largest excess at (K+inf, row) 1, pairs with w'>0: 0
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 0: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 1: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 2: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 3: increment 5 > 4
+order 28 dihedral, random k (trial 1): n=28 p=7 rows=4 dim N(all classes)=8
+  order 28 dihedral, random k (trial 1): d=2, sets 11, pairs 28, mismatches 0; c values [0, 1, 2], h1 values [0, 1, 2], largest excess at (K+inf, row) 1, pairs with w'>0: 0
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 0: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 1: increment 5 > 4
+    violation: classes [0, 1, 2, 3, 4] (4 = inf), omit 3: increment 5 > 4
+order 28 dihedral, searched rows: n=28 p=7 rows=3 dim N(all classes)=3
+  order 28 dihedral, searched rows: d=2, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 21 d=3, three family rows (trial 0): n=21 p=7 rows=3 dim N(all classes)=4
+  order 21 d=3, three family rows (trial 0): d=3, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 21 d=3, three family rows (trial 1): n=21 p=7 rows=3 dim N(all classes)=4
+  order 21 d=3, three family rows (trial 1): d=3, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 21 d=3, two family rows + searched rows: n=21 p=7 rows=3 dim N(all classes)=3
+  order 21 d=3, two family rows + searched rows: d=3, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 21 d=3, searched rows: n=21 p=7 rows=3 dim N(all classes)=3
+  order 21 d=3, searched rows: d=3, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 21 d=1 control, three family rows (trial 0): n=21 p=7 rows=3 dim N(all classes)=5
+  order 21 d=1 control, three family rows (trial 0): d=1, sets 4, pairs 9, mismatches 0; c values [1], h1 values [1, 2], largest excess at (K+inf, row) 0, pairs with w'>0: 0
+order 21 d=1 control, three family rows (trial 1): n=21 p=7 rows=3 dim N(all classes)=5
+  order 21 d=1 control, three family rows (trial 1): d=1, sets 4, pairs 9, mismatches 0; c values [1], h1 values [1, 2], largest excess at (K+inf, row) 0, pairs with w'>0: 0
+order 21 d=1 control, two family rows + searched rows: n=21 p=7 rows=3 dim N(all classes)=5
+  order 21 d=1 control, two family rows + searched rows: d=1, sets 4, pairs 9, mismatches 0; c values [1], h1 values [1, 2], largest excess at (K+inf, row) 0, pairs with w'>0: 0
+order 21 d=1 control, searched rows: n=21 p=7 rows=4 dim N(all classes)=7
+  order 21 d=1 control, searched rows: d=1, sets 11, pairs 28, mismatches 0; c values [1], h1 values [1, 2, 3], largest excess at (K+inf, row) 0, pairs with w'>0: 0
+order 39 d=3, three family rows (trial 0): n=39 p=13 rows=3 dim N(all classes)=4
+  order 39 d=3, three family rows (trial 0): d=3, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 39 d=3, three family rows (trial 1): n=39 p=13 rows=3 dim N(all classes)=4
+  order 39 d=3, three family rows (trial 1): d=3, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 39 d=3, two family rows + searched rows: n=39 p=13 rows=2 dim N(all classes)=2
+  order 39 d=3, two family rows + searched rows: d=3, sets 1, pairs 2, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 39 d=3, searched rows: n=39 p=13 rows=3 dim N(all classes)=3
+  order 39 d=3, searched rows: d=3, sets 4, pairs 9, mismatches 0; c values [0], h1 values [0], largest excess at (K+inf, row) -1, pairs with w'>0: 0
+order 39 d=1 control, three family rows (trial 0): n=39 p=13 rows=3 dim N(all classes)=5
+  order 39 d=1 control, three family rows (trial 0): d=1, sets 4, pairs 9, mismatches 0; c values [1], h1 values [1, 2], largest excess at (K+inf, row) 0, pairs with w'>0: 0
+order 39 d=1 control, three family rows (trial 1): n=39 p=13 rows=3 dim N(all classes)=5
+  order 39 d=1 control, three family rows (trial 1): d=1, sets 4, pairs 9, mismatches 0; c values [1], h1 values [1, 2], largest excess at (K+inf, row) 0, pairs with w'>0: 0
+order 39 d=1 control, two family rows + searched rows: n=39 p=13 rows=2 dim N(all classes)=3
+  order 39 d=1 control, two family rows + searched rows: d=1, sets 1, pairs 2, mismatches 0; c values [1], h1 values [1], largest excess at (K+inf, row) 0, pairs with w'>0: 0
+order 39 d=1 control, searched rows: n=39 p=13 rows=3 dim N(all classes)=5
+  order 39 d=1 control, searched rows: d=1, sets 4, pairs 9, mismatches 0; c values [1], h1 values [1, 2], largest excess at (K+inf, row) 0, pairs with w'>0: 0
+TOTAL: sets 139, pairs 335, mismatches 0
+time 141.2s
