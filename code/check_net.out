@@ -1,0 +1,103 @@
+Howard-Myrvold: order 10, p = 2, 4-net verified from the definition
+  rank 34 = 4n - 6; lines x points 34; with all-one word added 34
+  classes (0, 1, 2): rank 28 = 3n - 2; difference 6, conjectured >= 7: VIOLATED
+  classes (0, 1, 3): rank 28 = 3n - 2; difference 6, conjectured >= 7: VIOLATED
+  classes (0, 2, 3): rank 28 = 3n - 2; difference 6, conjectured >= 7: VIOLATED
+  classes (1, 2, 3): rank 28 = 3n - 2; difference 6, conjectured >= 7: VIOLATED
+  second rank routine: 34 [28, 28, 28, 28]
+AG(2,7), 5 classes: order 7, p = 7, 5-net verified from the definition
+  rank 25 = 5n - 10; lines x points 25; with all-one word added 25
+  classes (0, 1, 2): rank 18 = 3n - 3
+  classes (0, 1, 3): rank 18 = 3n - 3
+  classes (0, 1, 4): rank 18 = 3n - 3
+  classes (0, 2, 3): rank 18 = 3n - 3
+  classes (0, 2, 4): rank 18 = 3n - 3
+  classes (0, 3, 4): rank 18 = 3n - 3
+  classes (1, 2, 3): rank 18 = 3n - 3
+  classes (1, 2, 4): rank 18 = 3n - 3
+  classes (1, 3, 4): rank 18 = 3n - 3
+  classes (2, 3, 4): rank 18 = 3n - 3
+  classes (0, 1, 2, 3): rank 22 = 4n - 6; difference 3, conjectured >= 3: ok
+  classes (0, 1, 2, 4): rank 22 = 4n - 6; difference 3, conjectured >= 3: ok
+  classes (0, 1, 3, 4): rank 22 = 4n - 6; difference 3, conjectured >= 3: ok
+  classes (0, 2, 3, 4): rank 22 = 4n - 6; difference 3, conjectured >= 3: ok
+  classes (1, 2, 3, 4): rank 22 = 4n - 6; difference 3, conjectured >= 3: ok
+  second rank routine: 25 [22, 22, 22, 22, 22]
+dihedral net, p = 5: order 20, p = 5, 5-net verified from the definition
+  rank 92 = 5n - 8; lines x points 92; with all-one word added 92
+  classes (0, 1, 2): rank 58 = 3n - 2
+  classes (0, 1, 3): rank 58 = 3n - 2
+  classes (0, 1, 4): rank 58 = 3n - 2
+  classes (0, 2, 3): rank 58 = 3n - 2
+  classes (0, 2, 4): rank 58 = 3n - 2
+  classes (0, 3, 4): rank 58 = 3n - 2
+  classes (1, 2, 3): rank 58 = 3n - 2
+  classes (1, 2, 4): rank 57 = 3n - 3
+  classes (1, 3, 4): rank 57 = 3n - 3
+  classes (2, 3, 4): rank 57 = 3n - 3
+  classes (0, 1, 2, 3): rank 77 = 4n - 3; difference 15, conjectured >= 16: VIOLATED
+  classes (0, 1, 2, 4): rank 75 = 4n - 5; difference 17, conjectured >= 16: ok
+  classes (0, 1, 3, 4): rank 75 = 4n - 5; difference 17, conjectured >= 16: ok
+  classes (0, 2, 3, 4): rank 75 = 4n - 5; difference 17, conjectured >= 16: ok
+  classes (1, 2, 3, 4): rank 75 = 4n - 5; difference 17, conjectured >= 16: ok
+  second rank routine: 92 [77, 75, 75, 75, 75]
+  no transversal: covering identity verified for all 16 fibres (5p = 4p + 4t has no solution)
+  0.3 s
+dihedral net, p = 7: order 28, p = 7, 5-net verified from the definition
+  rank 132 = 5n - 8; lines x points 132; with all-one word added 132
+  classes (0, 1, 2): rank 82 = 3n - 2
+  classes (0, 1, 3): rank 82 = 3n - 2
+  classes (0, 1, 4): rank 82 = 3n - 2
+  classes (0, 2, 3): rank 82 = 3n - 2
+  classes (0, 2, 4): rank 82 = 3n - 2
+  classes (0, 3, 4): rank 82 = 3n - 2
+  classes (1, 2, 3): rank 82 = 3n - 2
+  classes (1, 2, 4): rank 81 = 3n - 3
+  classes (1, 3, 4): rank 81 = 3n - 3
+  classes (2, 3, 4): rank 81 = 3n - 3
+  classes (0, 1, 2, 3): rank 109 = 4n - 3; difference 23, conjectured >= 24: VIOLATED
+  classes (0, 1, 2, 4): rank 107 = 4n - 5; difference 25, conjectured >= 24: ok
+  classes (0, 1, 3, 4): rank 107 = 4n - 5; difference 25, conjectured >= 24: ok
+  classes (0, 2, 3, 4): rank 107 = 4n - 5; difference 25, conjectured >= 24: ok
+  classes (1, 2, 3, 4): rank 107 = 4n - 5; difference 25, conjectured >= 24: ok
+  second rank routine: 132 [109, 107, 107, 107, 107]
+  no transversal: covering identity verified for all 16 fibres (5p = 4p + 4t has no solution)
+  0.7 s
+dihedral net, p = 11: order 44, p = 11, 5-net verified from the definition
+  rank 212 = 5n - 8; lines x points 212; with all-one word added 212
+  classes (0, 1, 2): rank 130 = 3n - 2
+  classes (0, 1, 3): rank 130 = 3n - 2
+  classes (0, 1, 4): rank 130 = 3n - 2
+  classes (0, 2, 3): rank 130 = 3n - 2
+  classes (0, 2, 4): rank 130 = 3n - 2
+  classes (0, 3, 4): rank 130 = 3n - 2
+  classes (1, 2, 3): rank 130 = 3n - 2
+  classes (1, 2, 4): rank 129 = 3n - 3
+  classes (1, 3, 4): rank 129 = 3n - 3
+  classes (2, 3, 4): rank 129 = 3n - 3
+  classes (0, 1, 2, 3): rank 173 = 4n - 3; difference 39, conjectured >= 40: VIOLATED
+  classes (0, 1, 2, 4): rank 171 = 4n - 5; difference 41, conjectured >= 40: ok
+  classes (0, 1, 3, 4): rank 171 = 4n - 5; difference 41, conjectured >= 40: ok
+  classes (0, 2, 3, 4): rank 171 = 4n - 5; difference 41, conjectured >= 40: ok
+  classes (1, 2, 3, 4): rank 171 = 4n - 5; difference 41, conjectured >= 40: ok
+  no transversal: covering identity verified for all 16 fibres (5p = 4p + 4t has no solution)
+  3.0 s
+dihedral net, p = 13: order 52, p = 13, 5-net verified from the definition
+  rank 252 = 5n - 8; lines x points 252; with all-one word added 252
+  classes (0, 1, 2): rank 154 = 3n - 2
+  classes (0, 1, 3): rank 154 = 3n - 2
+  classes (0, 1, 4): rank 154 = 3n - 2
+  classes (0, 2, 3): rank 154 = 3n - 2
+  classes (0, 2, 4): rank 154 = 3n - 2
+  classes (0, 3, 4): rank 154 = 3n - 2
+  classes (1, 2, 3): rank 154 = 3n - 2
+  classes (1, 2, 4): rank 153 = 3n - 3
+  classes (1, 3, 4): rank 153 = 3n - 3
+  classes (2, 3, 4): rank 153 = 3n - 3
+  classes (0, 1, 2, 3): rank 205 = 4n - 3; difference 47, conjectured >= 48: VIOLATED
+  classes (0, 1, 2, 4): rank 203 = 4n - 5; difference 49, conjectured >= 48: ok
+  classes (0, 1, 3, 4): rank 203 = 4n - 5; difference 49, conjectured >= 48: ok
+  classes (0, 2, 3, 4): rank 203 = 4n - 5; difference 49, conjectured >= 48: ok
+  classes (1, 2, 3, 4): rank 203 = 4n - 5; difference 49, conjectured >= 48: ok
+  no transversal: covering identity verified for all 16 fibres (5p = 4p + 4t has no solution)
+  5.6 s
