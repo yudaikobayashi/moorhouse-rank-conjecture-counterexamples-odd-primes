@@ -1,0 +1,55 @@
+control20      n= 20 k= 5 p= 5 dimN=  8 rank=  92 violating pairs= 1 max excess= 1  [0.0s]
+    1 classes: rank 20 = 1n-0 (5 subsets)
+    2 classes: rank 39 = 2n-1 (10 subsets)
+    3 classes: rank 58 = 3n-2 (7 subsets), rank 57 = 3n-3 (3 subsets)
+    4 classes: rank 77 = 4n-3 (1 subsets), rank 75 = 4n-5 (4 subsets)
+    5 classes: rank 92 = 5n-8 (1 subsets)
+    violation: classes (0, 1, 2, 3, 4) omit 4 excess 1 rank difference 15 conjectured >= 16
+MOLS14         n= 14 k= 6 p= 2 dimN= 17 rank=  67 violating pairs= 6 max excess= 5  [0.0s]
+    1 classes: rank 14 = 1n-0 (6 subsets)
+    2 classes: rank 27 = 2n-1 (15 subsets)
+    3 classes: rank 40 = 3n-2 (20 subsets)
+    4 classes: rank 53 = 4n-3 (15 subsets)
+    5 classes: rank 63 = 5n-7 (6 subsets)
+    6 classes: rank 67 = 6n-17 (1 subsets)
+    violation: classes (0, 1, 2, 3, 4, 5) omit 0 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 1 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 2 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 3 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 4 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 5 excess 5 rank difference 4 conjectured >= 9
+    second routine (general F_p elimination, p=2): rank 67 5-subnets [63, 63, 63, 63, 63, 63]
+MOLS14         n= 14 k= 6 p= 7 dimN=  6 rank=  78 violating pairs= 0 max excess= 0  [0.1s]
+    1 classes: rank 14 = 1n-0 (6 subsets)
+    2 classes: rank 27 = 2n-1 (15 subsets)
+    3 classes: rank 40 = 3n-2 (20 subsets)
+    4 classes: rank 53 = 4n-3 (15 subsets)
+    5 classes: rank 66 = 5n-4 (6 subsets)
+    6 classes: rank 78 = 6n-6 (1 subsets)
+    common transversals of the 4 squares: 12 (search nodes 18778, 0.0s); a seventh class needs 14 disjoint ones
+MOLS10         n= 10 k= 4 p= 2 dimN=  3 rank=  37 violating pairs= 0 max excess= 0  [0.0s]
+MOLS10         n= 10 k= 4 p= 5 dimN=  3 rank=  37 violating pairs= 0 max excess= 0  [0.0s]
+MOLS12         n= 12 k= 7 p= 3 dimN= 11 rank=  73 violating pairs= 0 max excess= 0  [0.1s]
+MOLS15         n= 15 k= 6 p= 3 dimN=  9 rank=  81 violating pairs= 0 max excess= 0  [0.1s]
+MOLS15         n= 15 k= 6 p= 5 dimN= 11 rank=  79 violating pairs= 0 max excess= 0  [0.1s]
+MOLS18         n= 18 k= 5 p= 2 dimN=  4 rank=  86 violating pairs= 0 max excess= 0  [0.0s]
+QDM19          n= 20 k= 6 p= 5 dimN=  5 rank= 115 violating pairs= 0 max excess= 0  [0.1s]
+QDM21_5        n= 22 k= 5 p= 2 dimN=  4 rank= 106 violating pairs= 0 max excess= 0  [0.0s]
+QDM21_5        n= 22 k= 5 p=11 dimN=  4 rank= 106 violating pairs= 0 max excess= 0  [0.1s]
+QDM21_6        n= 26 k= 6 p= 2 dimN=  5 rank= 151 violating pairs= 0 max excess= 0  [0.0s]
+QDM21_6        n= 26 k= 6 p=13 dimN=  5 rank= 151 violating pairs= 0 max excess= 0  [0.2s]
+QDM25          n= 30 k= 6 p= 2 dimN=  5 rank= 175 violating pairs= 0 max excess= 0  [0.0s]
+QDM25          n= 30 k= 6 p= 3 dimN=  5 rank= 175 violating pairs= 0 max excess= 0  [0.4s]
+QDM25          n= 30 k= 6 p= 5 dimN=  5 rank= 175 violating pairs= 0 max excess= 0  [0.4s]
+DM12           n= 12 k= 7 p= 3 dimN= 11 rank=  73 violating pairs= 0 max excess= 0  [0.1s]
+DM21           n= 21 k= 7 p= 3 dimN= 11 rank= 136 violating pairs= 0 max excess= 0  [0.4s]
+DM21           n= 21 k= 7 p= 7 dimN= 11 rank= 136 violating pairs= 0 max excess= 0  [0.4s]
+DM24           n= 24 k= 9 p= 3 dimN= 15 rank= 201 violating pairs= 0 max excess= 0  [3.6s]
+DM28           n= 28 k= 7 p= 7 dimN= 11 rank= 185 violating pairs= 0 max excess= 0  [0.9s]
+DM33           n= 33 k= 7 p= 3 dimN= 11 rank= 220 violating pairs= 0 max excess= 0  [1.5s]
+DM33           n= 33 k= 7 p=11 dimN= 11 rank= 220 violating pairs= 0 max excess= 0  [1.6s]
+DM35           n= 35 k= 7 p= 5 dimN= 11 rank= 234 violating pairs= 0 max excess= 0  [1.8s]
+DM35           n= 35 k= 7 p= 7 dimN= 17 rank= 228 violating pairs= 0 max excess= 0  [1.7s]
+DM39           n= 39 k= 7 p= 3 dimN= 11 rank= 262 violating pairs= 0 max excess= 0  [3.5s]
+DM39           n= 39 k= 7 p=13 dimN= 11 rank= 262 violating pairs= 0 max excess= 0  [3.2s]
+DM45           n= 45 k= 8 p= 5 dimN= 14 rank= 346 violating pairs= 0 max excess= 0  [15.4s]

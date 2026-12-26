@@ -1,0 +1,19 @@
+orbits [21, 21, 7, 7] agreements Counter({1: 1176, 0: 364})
+classes [14, 14, 14, 14]
+Todorov        n= 14 k= 6 p= 2 dimN= 17 rank=  67 violating pairs= 6 max excess= 5  [0.0s]
+    1 classes: rank 14 = 1n-0 (6 subsets)
+    2 classes: rank 27 = 2n-1 (15 subsets)
+    3 classes: rank 40 = 3n-2 (20 subsets)
+    4 classes: rank 53 = 4n-3 (15 subsets)
+    5 classes: rank 63 = 5n-7 (6 subsets)
+    6 classes: rank 67 = 6n-17 (1 subsets)
+    violation: classes (0, 1, 2, 3, 4, 5) omit 0 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 1 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 2 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 3 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 4 excess 5 rank difference 4 conjectured >= 9
+    violation: classes (0, 1, 2, 3, 4, 5) omit 5 excess 5 rank difference 4 conjectured >= 9
+Todorov        n= 14 k= 6 p= 7 dimN=  6 rank=  78 violating pairs= 0 max excess= 0  [0.1s]
+common transversals: 12
+points by number of transversals: [(0, 42), (1, 147), (3, 7)] [(0, 42), (1, 147), (3, 7)]
+isomorphisms onto the net of the squares in SageMath (class permutations allowed): 126

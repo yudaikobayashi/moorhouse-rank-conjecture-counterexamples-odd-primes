@@ -1,0 +1,15 @@
+class-preserving automorphisms: 7 Counter({(7, 0): 6, (1, 196): 1}) (order, fixed points)
+dim N = 17
+dimension modulo the trivial relations: 12
+relations with an odd weight: 0
+  type (0, 4, 4, 4, 4, 4) : 42
+  type (2, 2, 4, 4, 6, 6) : 126
+  type (4, 4, 4, 4, 4, 4) : 28
+  type (2, 2, 4, 6, 6, 8) : 252
+  type (2, 4, 4, 6, 6, 6) : 126
+  type (4, 4, 4, 4, 4, 8) : 42
+  type (2, 4, 6, 6, 6, 8) : 126
+  type (4, 4, 4, 6, 6, 8) : 182
+  type (4, 4, 6, 6, 6, 6) : 630
+  type (4, 6, 6, 6, 6, 8) : 1092
+  type (6, 6, 6, 6, 6, 6) : 1449
