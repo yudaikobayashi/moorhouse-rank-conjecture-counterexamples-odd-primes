@@ -1,0 +1,18 @@
+group of order 21: associative, identity, inverses, non-abelian: True
+difference matrix (x -> u_l(x)^-1 u_i(x) bijective for all 12 ordered pairs): True
+rows 3 and 4 are orthomorphisms of G, orthogonal to each other: True
+net axioms for the 5-net (10 pairs of classes): True
+5-net of order 21, p = 7: d(all 5 classes) = 4, rank_p = 101; pairs (K, i) tested: 75; largest excess 0; violating pairs: 0
+    d(four rows) = 3, d(four rows and centre) = 4; d by number of classes: {1: [0], 2: [1], 3: [2], 4: [3], 5: [4]}
+    class row1  : inc = 1 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+    class row2  : inc = 1 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+    class row3  : inc = 1 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+    class row4  : inc = 1 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+    class centre: inc = 1 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+5-net of order 21, p = 3: d(all 5 classes) = 7, rank_p = 98; pairs (K, i) tested: 75; largest excess 0; violating pairs: 0
+    d(four rows) = 3, d(four rows and centre) = 7; d by number of classes: {1: [0], 2: [1], 3: [2, 3], 4: [3, 5], 5: [7]}
+    class row1  : inc = 2 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+    class row2  : inc = 2 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+    class row3  : inc = 2 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+    class row4  : inc = 2 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)
+    class centre: inc = 4 = dim(C_i meet C_T) = n - dim sigma_i(C_T^perp)

@@ -1,0 +1,22 @@
+two Latin squares of order 10, orthogonal: True
+net axioms (6 pairs of classes): True
+Howard-Myrvold 4-net, p = 2: d(all 4 classes) = 6, rank_p = 34; pairs (K, i) tested: 28; largest excess 1; violating pairs: 4
+    violation: classes {rows, columns, symbols of square 1, symbols of square 2}, omitted class rows, excess 1
+    violation: classes {rows, columns, symbols of square 1, symbols of square 2}, omitted class columns, excess 1
+    violation: classes {rows, columns, symbols of square 1, symbols of square 2}, omitted class symbols of square 1, excess 1
+    violation: classes {rows, columns, symbols of square 1, symbols of square 2}, omitted class symbols of square 2, excess 1
+    rank_p of the 4-net: 34; of the 3-subnets: [28, 28, 28, 28]
+    class rows                : dim(C_i meet C_T) = 4, dim sigma_i(C_T^perp) = 6  (stage needs <= 3)
+    class columns             : dim(C_i meet C_T) = 4, dim sigma_i(C_T^perp) = 6  (stage needs <= 3)
+    class symbols of square 1 : dim(C_i meet C_T) = 4, dim sigma_i(C_T^perp) = 6  (stage needs <= 3)
+    class symbols of square 2 : dim(C_i meet C_T) = 4, dim sigma_i(C_T^perp) = 6  (stage needs <= 3)
+Howard-Myrvold 4-net, p = 5: d(all 4 classes) = 3, rank_p = 37; pairs (K, i) tested: 28; largest excess 0; violating pairs: 0
+    rank_p of the 4-net: 37; of the 3-subnets: [28, 28, 28, 28]
+direction rows                : collineations fixing every line of this class: 1 fixing each other class, 1 in all; non-identity: 0
+direction columns             : collineations fixing every line of this class: 1 fixing each other class, 1 in all; non-identity: 0
+direction symbols of square 1 : collineations fixing every line of this class: 1 fixing each other class, 1 in all; non-identity: 0
+direction symbols of square 2 : collineations fixing every line of this class: 1 fixing each other class, 1 in all; non-identity: 0
+class rows                : transversals of the other three classes: 684; differences of their profiles span dimension 6 over F_2 (n - 4 = 6)
+class columns             : transversals of the other three classes: 880; differences of their profiles span dimension 6 over F_2 (n - 4 = 6)
+class symbols of square 1 : transversals of the other three classes: 880; differences of their profiles span dimension 6 over F_2 (n - 4 = 6)
+class symbols of square 2 : transversals of the other three classes: 880; differences of their profiles span dimension 6 over F_2 (n - 4 = 6)

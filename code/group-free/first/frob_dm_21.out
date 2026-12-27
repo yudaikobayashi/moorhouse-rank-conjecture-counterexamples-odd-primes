@@ -1,0 +1,28 @@
+group Z_7 x| Z_3 (order 21), 4 rows: difference matrix FOUND (35s, 4263 variables, 18083 clauses)
+   prime 3: d(all 5 classes) = 7, d(rows only) = 3, largest excess over all pairs 0, violating pairs 0 []
+   prime 7: d(all 5 classes) = 4, d(rows only) = 3, largest excess over all pairs 0, violating pairs 0 []
+5 rows, no symmetry: undecided after 420 s
+automorphism s=1 t=1 of order 7
+group Z_7 x| Z_3 (order 21), 5 rows: NONE EXISTS (0s, 7686 variables, 44229 clauses)
+automorphism s=2 t=0 of order 3
+group Z_7 x| Z_3 (order 21), 5 rows: NONE EXISTS (0s, 7686 variables, 44229 clauses)
+automorphism s=6 t=0 of order 2
+group Z_7 x| Z_3 (order 21), 5 rows: NONE EXISTS (0s, 7686 variables, 44229 clauses)
+automorphism s=3 t=0 of order 6
+group Z_7 x| Z_3 (order 21), 5 rows: NONE EXISTS (0s, 7686 variables, 44229 clauses)
+automorphism s=1 t=1 of order 7
+group Z_7 x| Z_3 (order 21), 3 rows: difference matrix FOUND (0s, 1701 variables, 4222 clauses)
+automorphism s=2 t=0 of order 3
+group Z_7 x| Z_3 (order 21), 3 rows: difference matrix FOUND (0s, 1701 variables, 4222 clauses)
+automorphism s=6 t=0 of order 2
+group Z_7 x| Z_3 (order 21), 3 rows: difference matrix FOUND (0s, 1701 variables, 4222 clauses)
+automorphism s=3 t=0 of order 6
+group Z_7 x| Z_3 (order 21), 3 rows: difference matrix FOUND (0s, 1701 variables, 4222 clauses)
+automorphism s=1 t=1 of order 7
+group Z_7 x| Z_3 (order 21), 4 rows: NONE EXISTS (0s, 4263 variables, 18965 clauses)
+automorphism s=2 t=0 of order 3
+group Z_7 x| Z_3 (order 21), 4 rows: NONE EXISTS (0s, 4263 variables, 18965 clauses)
+automorphism s=6 t=0 of order 2
+group Z_7 x| Z_3 (order 21), 4 rows: NONE EXISTS (0s, 4263 variables, 18965 clauses)
+automorphism s=3 t=0 of order 6
+group Z_7 x| Z_3 (order 21), 4 rows: NONE EXISTS (0s, 4263 variables, 18965 clauses)

@@ -1,0 +1,6 @@
+group Z_3 x| Z_2 (order 6), 3 rows: NONE EXISTS (0s, 126 variables, 271 clauses)
+group Z_5 x| Z_2 (order 10), 3 rows: NONE EXISTS (0s, 370 variables, 811 clauses)
+group Z_7 x| Z_2 (order 14), 3 rows: NONE EXISTS (14s, 742 variables, 1639 clauses)
+group Z_7 x| Z_3 (order 21), 3 rows: difference matrix FOUND (0s, 1701 variables, 3781 clauses)
+   prime 3: d(all 4 classes) = 5, d(rows only) = 2, largest excess over all pairs 0, violating pairs 0 []
+   prime 7: d(all 4 classes) = 3, d(rows only) = 2, largest excess over all pairs 0, violating pairs 0 []

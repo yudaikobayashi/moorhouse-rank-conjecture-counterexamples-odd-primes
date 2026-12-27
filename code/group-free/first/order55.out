@@ -1,0 +1,6 @@
+trial 0: lambda [0, 2, 4, 3, 6], d(5 rows) = 10, d(5 rows + inf) = 11, largest excess 0, violations 0
+trial 1: lambda [0, 5, 2, 3, 8], d(5 rows) = 8, d(5 rows + inf) = 9, largest excess 0, violations 0
+trial 2: lambda [0, 9, 7, 10, 5], d(5 rows) = 8, d(5 rows + inf) = 9, largest excess 0, violations 0
+trial 3: lambda [0, 1, 5, 10, 2], d(5 rows) = 7, d(5 rows + inf) = 8, largest excess 0, violations 0
+trial 4: lambda [0, 2, 7, 5, 3], d(5 rows) = 7, d(5 rows + inf) = 8, largest excess 0, violations 0
+trial 5: lambda [0, 2, 7, 10, 3], d(5 rows) = 7, d(5 rows + inf) = 8, largest excess 0, violations 0

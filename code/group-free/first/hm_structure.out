@@ -1,0 +1,5 @@
+dim N_K = 6  rank = 34
+omit rows     : dim N_T = 2, inc = dim W = 4 (allowed 3), weights of W [(0, 1), (4, 7), (6, 7), (10, 1)]; transversals of T: 684, their profile differences span dim 6 (so inc <= 4), W orthogonal to them: True
+omit columns  : dim N_T = 2, inc = dim W = 4 (allowed 3), weights of W [(0, 1), (4, 7), (6, 7), (10, 1)]; transversals of T: 880, their profile differences span dim 6 (so inc <= 4), W orthogonal to them: True
+omit square A : dim N_T = 2, inc = dim W = 4 (allowed 3), weights of W [(0, 1), (4, 7), (6, 7), (10, 1)]; transversals of T: 880, their profile differences span dim 6 (so inc <= 4), W orthogonal to them: True
+omit square B : dim N_T = 2, inc = dim W = 4 (allowed 3), weights of W [(0, 1), (4, 7), (6, 7), (10, 1)]; transversals of T: 880, their profile differences span dim 6 (so inc <= 4), W orthogonal to them: True

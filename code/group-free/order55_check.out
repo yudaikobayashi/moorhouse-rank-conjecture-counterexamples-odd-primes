@@ -1,0 +1,31 @@
+group of order 55: associative, non-abelian: True
+k = 0, lambda = [1, 3, 2, 4, 6]: difference matrix and net axioms hold
+    6-net of order 55, p = 11: d(all 6 classes) = 11, rank_p = 319; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 10, d(five rows and centre) = 11
+    6-net of order 55, p = 5: d(all 6 classes) = 15, rank_p = 315; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 10, d(five rows and centre) = 15
+k = 0, lambda = [1, 2, 4, 10, 9]: difference matrix and net axioms hold
+    6-net of order 55, p = 11: d(all 6 classes) = 11, rank_p = 319; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 10, d(five rows and centre) = 11
+    6-net of order 55, p = 5: d(all 6 classes) = 15, rank_p = 315; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 10, d(five rows and centre) = 15
+k_i = t_i / theta(mu_0 j), t = [0, 8, 6, 5, 6], lambda = [0, 8, 9, 7, 4]: difference matrix and net axioms hold
+    6-net of order 55, p = 11: d(all 6 classes) = 9, rank_p = 321; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 8, d(five rows and centre) = 9
+    6-net of order 55, p = 5: d(all 6 classes) = 15, rank_p = 315; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 10, d(five rows and centre) = 15
+k_i = t_i / theta(mu_0 j), t = [0, 3, 8, 0, 9], lambda = [0, 9, 1, 5, 10]: difference matrix and net axioms hold
+    6-net of order 55, p = 11: d(all 6 classes) = 9, rank_p = 321; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 8, d(five rows and centre) = 9
+    6-net of order 55, p = 5: d(all 6 classes) = 15, rank_p = 315; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 10, d(five rows and centre) = 15
+k random, lambda = [7, 3, 0, 6, 1]: difference matrix and net axioms hold
+    6-net of order 55, p = 11: d(all 6 classes) = 8, rank_p = 322; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 7, d(five rows and centre) = 8
+    6-net of order 55, p = 5: d(all 6 classes) = 15, rank_p = 315; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 10, d(five rows and centre) = 15
+k random, lambda = [8, 2, 7, 3, 9]: difference matrix and net axioms hold
+    6-net of order 55, p = 11: d(all 6 classes) = 8, rank_p = 322; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 7, d(five rows and centre) = 8
+    6-net of order 55, p = 5: d(all 6 classes) = 15, rank_p = 315; pairs (K, i) tested: 186; largest excess 0; violating pairs: 0
+        d(five rows) = 10, d(five rows and centre) = 15

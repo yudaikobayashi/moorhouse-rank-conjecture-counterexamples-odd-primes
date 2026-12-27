@@ -401,6 +401,8 @@ The pair of squares of order 10 in this table is the one stored in SageMath, not
 
 For p = 2 a failure by more than 1 (§7.1) and a failure with an even number of classes (Howard–Myrvold, k = 4) were known or shown above; the statements here concern odd primes. We do not know whether any of these nets lies in an affine plane.
 
+**Without a group: the prime 2, and order 21.** [`notes/group-free-form-prime-two-and-order-21.md`](notes/group-free-form-prime-two-and-order-21.md) compares the two kinds of failure. The quantity that H¹ computes above is dim(C_i ∩ C_T) − 1, where C_i and C_T are the spans of the lines of the class i and of the other classes; it is defined for every net. For n ≡ 2 (mod 4) no difference matrix over a group of order n has three rows (known: Hall–Paige 1955, Drake 1979), so a net that violates the bound for p = 2 ∥ n is never the net of a difference matrix with its centre class. The Howard–Myrvold net has no central translation other than the identity, in any of its four directions (computed). For odd order below 63 the candidates are the non-abelian groups of orders 21, 39, 55 and 57: the note gives a difference matrix with four rows over Z_7 ⋊ Z_3 (found by computer; its 5-net satisfies the bound at every stage for p = 3 and p = 7), and whether this group has five rows is not decided. Programs in `code/group-free/`.
+
 ## Literature
 
 Read for this note (the statements of the conjecture and what is said about counterexamples):
@@ -435,6 +437,7 @@ Not read:
 - `code/check_extensions.py`, `code/check_extensions.out`: check of Theorem 5 (violating nets that extend, all sets of classes). It imports `check_family.py`.
 - `code/check_known_nets.py`, `code/order14_structure.py`, `code/order14_todorov.py` and their `.out` files: the checks of §7. They read the difference matrices and Latin squares from SageMath's `combinat/designs/database.py` (not included here; give its path in the environment variable `SAGE_DATABASE`).
 - `code/first_derivation.py`: the program of the first derivation (pure Python; argument p). It builds the net and computes the two ranks.
+- `code/group-free/`: the checks of `notes/group-free-form-prime-two-and-order-21.md` (the Howard–Myrvold net, four rows over the non-abelian group of order 21, order 55); `first/` holds the programs of the first derivation, including the SAT search (needs `python-sat`).
 
 Related: [projective-planes-moorhouse-rank-conjecture](https://github.com/yudaikobayashi/projective-planes-moorhouse-rank-conjecture) (the revised conjecture and the nonexistence of planes of order 4p; nets of order 4p with central translations).
 
